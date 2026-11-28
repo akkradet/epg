@@ -12479,6 +12479,14 @@
     <title lang="bs">FRANCUSKA LIGA: PSG - Lorient, fudbal</title>
     <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
   </programme>
+  <programme start="20261128224500 +0100" stop="20261128231500 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">Premier League Stories: Engleska liga, emisija</title>
+    <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
+  </programme>
+  <programme start="20261128231500 +0100" stop="20261129000000 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">Premier League Stories: Engleska liga, emisija</title>
+    <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
+  </programme>
   <channel id="Arena Sport 2.ba">
     <display-name lang="bs">Arena Sport 2</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/arena2.png"/>
@@ -13107,11 +13115,11 @@
     <desc lang="bs">Tekken 7 je borbena igra koju je razvio i objavio Bandai Namco Entertainment.</desc>
   </programme>
   <programme start="20261128070000 +0100" stop="20261128080000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">PGL CS2 Major Singapore 2026 - Stage 2 - TBD</title>
+    <title lang="bs">PGL CS2 MAJOR SINGAPORE 2026 - STAGE 2 - G2 vs Liquid</title>
     <desc lang="bs">Counter-Strike 2 je taktička pucačina iz prvog lica za više igrača iz 2023. godine koju je razvio i objavio Valve. To je peti glavni nastavak serijala Counter-Strike.</desc>
   </programme>
   <programme start="20261128080000 +0100" stop="20261128090000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">PGL CS2 Major Singapore 2026 - Stage 2 - TBD</title>
+    <title lang="bs">PGL CS2 MAJOR SINGAPORE 2026 - STAGE 2 - NaVi vs PARIVISION</title>
     <desc lang="bs">Counter-Strike 2 je taktička pucačina iz prvog lica za više igrača iz 2023. godine koju je razvio i objavio Valve. To je peti glavni nastavak serijala Counter-Strike.</desc>
   </programme>
   <programme start="20261128090000 +0100" stop="20261128093000 +0100" channel="Arena eSport.ba">
@@ -13162,15 +13170,15 @@
     <title lang="bs">MIGZ1 - Clair Obscur: Expedition 33</title>
   </programme>
   <programme start="20261128193000 +0100" stop="20261128203000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">PGL CS2 Major Singapore 2026 - Stage 2 - TBD</title>
+    <title lang="bs">PGL CS2 MAJOR SINGAPORE 2026 - STAGE 2 - G2 vs Liquid</title>
     <desc lang="bs">Counter-Strike 2 je taktička pucačina iz prvog lica za više igrača iz 2023. godine koju je razvio i objavio Valve. To je peti glavni nastavak serijala Counter-Strike.</desc>
   </programme>
   <programme start="20261128203000 +0100" stop="20261128213000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">PGL CS2 Major Singapore 2026 - Stage 2 - TBD</title>
+    <title lang="bs">PGL CS2 MAJOR SINGAPORE 2026 - STAGE 2 - NaVi vs PARIVISION</title>
     <desc lang="bs">Counter-Strike 2 je taktička pucačina iz prvog lica za više igrača iz 2023. godine koju je razvio i objavio Valve. To je peti glavni nastavak serijala Counter-Strike.</desc>
   </programme>
   <programme start="20261128213000 +0100" stop="20261128223000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">PGL CS2 Major Singapore 2026 - Stage 2 - TBD</title>
+    <title lang="bs">PGL CS2 MAJOR SINGAPORE 2026 - STAGE 2 - G2 vs NiP</title>
     <desc lang="bs">Counter-Strike 2 je taktička pucačina iz prvog lica za više igrača iz 2023. godine koju je razvio i objavio Valve. To je peti glavni nastavak serijala Counter-Strike.</desc>
   </programme>
   <programme start="20261128223000 +0100" stop="20261129000000 +0100" channel="Arena eSport.ba">
