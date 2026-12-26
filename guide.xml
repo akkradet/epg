@@ -432,503 +432,551 @@
     <display-name lang="bs">AS Premium 1</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/as_premium1.png"/>
   </channel>
-  <programme start="20261225000000 +0100" stop="20261225020000 +0100" channel="AS Premium 1.ba">
-    <title lang="bs">WWIN LIGA BIH: Željezničar - Radnik, snimak 13.12., fudbal</title>
-    <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
-  </programme>
-  <programme start="20261225020000 +0100" stop="20261225040000 +0100" channel="AS Premium 1.ba">
-    <title lang="bs">WWIN LIGA BIH: Sarajevo - Čelik, snimak 13.12., fudbal</title>
-    <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
-  </programme>
-  <programme start="20261225040000 +0100" stop="20261225050000 +0100" channel="AS Premium 1.ba">
-    <title lang="bs">WWIN LIGA BIH: REPORTAŽA, Borac, emisija</title>
-    <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
-  </programme>
-  <programme start="20261225050000 +0100" stop="20261225060000 +0100" channel="AS Premium 1.ba">
-    <title lang="bs">WWIN LIGA BIH: REPORTAŽA, Radnik, emisija</title>
-    <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
-  </programme>
-  <programme start="20261225060000 +0100" stop="20261225080000 +0100" channel="AS Premium 1.ba">
-    <title lang="bs">WWIN liga BiH: Zrinjski - Sloga, snimak 12.12., fudbal</title>
-    <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
-  </programme>
-  <programme start="20261225080000 +0100" stop="20261225100000 +0100" channel="AS Premium 1.ba">
+  <programme start="20261226000000 +0100" stop="20261226020000 +0100" channel="AS Premium 1.ba">
     <title lang="bs">WWIN liga BiH: Velež - Borac, snimak 20.12., fudbal</title>
     <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
   </programme>
-  <programme start="20261225100000 +0100" stop="20261225120000 +0100" channel="AS Premium 1.ba">
+  <programme start="20261226020000 +0100" stop="20261226040000 +0100" channel="AS Premium 1.ba">
     <title lang="bs">WWIN LIGA BIH: Željezničar - Radnik, snimak 13.12., fudbal</title>
     <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
   </programme>
-  <programme start="20261225120000 +0100" stop="20261225140000 +0100" channel="AS Premium 1.ba">
+  <programme start="20261226040000 +0100" stop="20261226060000 +0100" channel="AS Premium 1.ba">
     <title lang="bs">WWIN LIGA BIH: Sarajevo - Čelik, snimak 13.12., fudbal</title>
     <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
   </programme>
-  <programme start="20261225140000 +0100" stop="20261225160000 +0100" channel="AS Premium 1.ba">
+  <programme start="20261226060000 +0100" stop="20261226080000 +0100" channel="AS Premium 1.ba">
     <title lang="bs">WWIN liga BiH: Velež - Borac, snimak 20.12., fudbal</title>
     <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
   </programme>
-  <programme start="20261225160000 +0100" stop="20261225163000 +0100" channel="AS Premium 1.ba">
-    <title lang="bs">Engleska liga: The Big Interview, emisija</title>
-    <desc lang="bs">Prilika da čujete jedno od najvećih i najzanimljivijih imena u Premier ligi u promišljenijem formatu intervjua u sjedećem položaju.</desc>
-  </programme>
-  <programme start="20261225163000 +0100" stop="20261225183000 +0100" channel="AS Premium 1.ba">
-    <title lang="bs">ABA: Dubai - Bosna, košarka</title>
-    <desc lang="bs">ABA liga je međunarodno profesionalno košarkaško takmičenje za muškarce osnovano 2001. godine, koje okuplja vodeće klubove iz zemalja bivše Jugoslavije i sve veći broj ekipa iz drugih dijelova Evrope i Ujedinjenih Arapskih Emirata. U sezoni učestvuje 20 klubova podijeljenih u dvije grupe po deset, koji u regularnom dijelu igraju međusobno kod kuće i u gostima. Nakon toga slijedi faza Top 8 za četiri najbolje plasirane ekipe iz svake grupe te odvojena faza borbe za opstanak za preostale klubove, uz prenošenje prethodnih rezultata. Utakmice doigravanja za plasman u plej-of određuju posljednje učesnike plej-ofa, nakon čega se osam ekipa nadmeće u četvrtfinalnim serijama na dvije pobjede. Sezona završava završnim turnirom četiri najbolje ekipe, na kojem se odlučuje o regionalnom prvaku.</desc>
-  </programme>
-  <programme start="20261225183000 +0100" stop="20261225190000 +0100" channel="AS Premium 1.ba">
-    <title lang="bs">Engleska liga: The Big Interview, emisija</title>
-    <desc lang="bs">Prilika da čujete jedno od najvećih i najzanimljivijih imena u Premier ligi u promišljenijem formatu intervjua u sjedećem položaju.</desc>
-  </programme>
-  <programme start="20261225190000 +0100" stop="20261225200000 +0100" channel="AS Premium 1.ba">
-    <title lang="bs">WWIN LIGA BIH: REPORTAŽA, Široki Brijeg, emisija</title>
-    <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
-  </programme>
-  <programme start="20261225200000 +0100" stop="20261225210000 +0100" channel="AS Premium 1.ba">
-    <title lang="bs">WWIN LIGA BIH: Studio, VAR Specijal</title>
-    <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
-  </programme>
-  <programme start="20261225210000 +0100" stop="20261225220000 +0100" channel="AS Premium 1.ba">
-    <title lang="bs">WWIN LIGA BIH: REPORTAŽA, Čelik, emisija</title>
-    <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
-  </programme>
-  <programme start="20261225220000 +0100" stop="20261226000000 +0100" channel="AS Premium 1.ba">
+  <programme start="20261226080000 +0100" stop="20261226100000 +0100" channel="AS Premium 1.ba">
     <title lang="bs">WWIN liga BiH: Zrinjski - Sloga, snimak 12.12., fudbal</title>
     <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
+  </programme>
+  <programme start="20261226100000 +0100" stop="20261226110000 +0100" channel="AS Premium 1.ba">
+    <title lang="bs">WWIN LIGA BIH: REPORTAŽA, FK Željezničar, emisija</title>
+    <desc lang="bs">Premijer liga Bosne i Hercegovine je najjača nogometna liga u Bosni i Hercegovini i trenutno se sastoji od 10 klubova koji međusobno igraju po četiri puta. Osnovana je 2000. godine, kada je liga imala 22 ekipe. Ulaskom klubova iz Republike Srpske u Premijer ligu Bosne i Hercegovine 2002. godine došlo je do konačnog ujedinjenja nogometa u Bosni i Hercegovini. Posljednje dvije ekipe ispadaju na kraju sezone, dok se pobjednici Prve lige Federacije Bosne i Hercegovine i Prve lige Republike Srpske plasiraju u Premijer ligu.</desc>
+  </programme>
+  <programme start="20261226110000 +0100" stop="20261226130000 +0100" channel="AS Premium 1.ba">
+    <title lang="bs">TURSKA LIGA: Denizli - Fenerbahce, košarka</title>
+    <desc lang="bs">Turska košarkaška Superliga je najviši razred turskog košarkaškog natjecanja.Liga je osnovana 1966., tako što je zamijenila dotadašnje Tursko košarkaško prvenstvo između vodećih klubova iz Istanbula, Izmira i Ankare.</desc>
+  </programme>
+  <programme start="20261226130000 +0100" stop="20261226133000 +0100" channel="AS Premium 1.ba">
+    <title lang="bs">Engleska liga: The Big Interview, emisija</title>
+    <desc lang="bs">Prilika da čujete jedno od najvećih i najzanimljivijih imena u Premier ligi u promišljenijem formatu intervjua u sjedećem položaju.</desc>
+  </programme>
+  <programme start="20261226133000 +0100" stop="20261226153000 +0100" channel="AS Premium 1.ba">
+    <title lang="bs">ENGLESKA LIGA: Aston Villa - Leeds, fudbal</title>
+    <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
+  </programme>
+  <programme start="20261226153000 +0100" stop="20261226160000 +0100" channel="AS Premium 1.ba">
+    <title lang="bs">Engleska liga: The Big Interview, emisija</title>
+    <desc lang="bs">Prilika da čujete jedno od najvećih i najzanimljivijih imena u Premier ligi u promišljenijem formatu intervjua u sjedećem položaju.</desc>
+  </programme>
+  <programme start="20261226160000 +0100" stop="20261226180000 +0100" channel="AS Premium 1.ba">
+    <title lang="bs">ENGLESKA LIGA: Tottenham - Bournemouth, fudbal</title>
+    <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
+  </programme>
+  <programme start="20261226180000 +0100" stop="20261226183000 +0100" channel="AS Premium 1.ba">
+    <title lang="bs">Engleska liga: The Big Interview, emisija</title>
+    <desc lang="bs">Prilika da čujete jedno od najvećih i najzanimljivijih imena u Premier ligi u promišljenijem formatu intervjua u sjedećem položaju.</desc>
+  </programme>
+  <programme start="20261226183000 +0100" stop="20261226203000 +0100" channel="AS Premium 1.ba">
+    <title lang="bs">ENGLESKA LIGA: Hull - Liverpool, fudbal</title>
+    <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
+  </programme>
+  <programme start="20261226203000 +0100" stop="20261226210000 +0100" channel="AS Premium 1.ba">
+    <title lang="bs">Engleska liga: The Big Interview, emisija</title>
+    <desc lang="bs">Prilika da čujete jedno od najvećih i najzanimljivijih imena u Premier ligi u promišljenijem formatu intervjua u sjedećem položaju.</desc>
+  </programme>
+  <programme start="20261226210000 +0100" stop="20261226230000 +0100" channel="AS Premium 1.ba">
+    <title lang="bs">ENGLESKA LIGA: Newcastle - Manchester City, fudbal</title>
+    <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
   </programme>
   <channel id="AS Premium 2.ba">
     <display-name lang="bs">AS Premium 2</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/as_premium2.png"/>
   </channel>
-  <programme start="20261225000000 +0100" stop="20261225020000 +0100" channel="AS Premium 2.ba">
+  <programme start="20261226000000 +0100" stop="20261226020000 +0100" channel="AS Premium 2.ba">
     <title lang="bs">ITALIJANSKA LIGA: Sassuolo - Parma, snimak 19.12., fudbal</title>
     <desc lang="bs">Serie A najviši je rang profesionalnog nogometa u Italiji i najviša liga u sustavu talijanskih nogometnih liga. U svojem sadašnjem nacionalnom ligaškom formatu, u kojem svatko igra sa svakim, osnovana je 1929. godine, a klubovi iz nje ispadaju u Serie B i ulaze u nju iz te lige. Natjecanje organizira Lega Serie A, a prvaci osvajaju Scudetto i trofej Coppa Campioni d’Italia. Serie A jedna je od vodećih europskih nacionalnih liga te okuplja velike klubove poput Juventusa, Intera, Milana, Napolija i Rome. Najtrofejnija momčad u povijesti natjecanja je Juventus.</desc>
   </programme>
-  <programme start="20261225020000 +0100" stop="20261225040000 +0100" channel="AS Premium 2.ba">
+  <programme start="20261226020000 +0100" stop="20261226040000 +0100" channel="AS Premium 2.ba">
     <title lang="bs">ITALIJANSKA LIGA: Milan - Como, snimak 19.12., fudbal</title>
     <desc lang="bs">Serie A najviši je rang profesionalnog nogometa u Italiji i najviša liga u sustavu talijanskih nogometnih liga. U svojem sadašnjem nacionalnom ligaškom formatu, u kojem svatko igra sa svakim, osnovana je 1929. godine, a klubovi iz nje ispadaju u Serie B i ulaze u nju iz te lige. Natjecanje organizira Lega Serie A, a prvaci osvajaju Scudetto i trofej Coppa Campioni d’Italia. Serie A jedna je od vodećih europskih nacionalnih liga te okuplja velike klubove poput Juventusa, Intera, Milana, Napolija i Rome. Najtrofejnija momčad u povijesti natjecanja je Juventus.</desc>
   </programme>
-  <programme start="20261225040000 +0100" stop="20261225060000 +0100" channel="AS Premium 2.ba">
+  <programme start="20261226040000 +0100" stop="20261226060000 +0100" channel="AS Premium 2.ba">
     <title lang="bs">ITALIJANSKA LIGA: Roma - Juventus, snimak 19.12., fudbal</title>
     <desc lang="bs">Serie A najviši je rang profesionalnog nogometa u Italiji i najviša liga u sustavu talijanskih nogometnih liga. U svojem sadašnjem nacionalnom ligaškom formatu, u kojem svatko igra sa svakim, osnovana je 1929. godine, a klubovi iz nje ispadaju u Serie B i ulaze u nju iz te lige. Natjecanje organizira Lega Serie A, a prvaci osvajaju Scudetto i trofej Coppa Campioni d’Italia. Serie A jedna je od vodećih europskih nacionalnih liga te okuplja velike klubove poput Juventusa, Intera, Milana, Napolija i Rome. Najtrofejnija momčad u povijesti natjecanja je Juventus.</desc>
   </programme>
-  <programme start="20261225060000 +0100" stop="20261225080000 +0100" channel="AS Premium 2.ba">
-    <title lang="bs">ITALIJANSKA LIGA: Torino - Cagliari, snimak 20.12., fudbal</title>
-    <desc lang="bs">Serie A najviši je rang profesionalnog nogometa u Italiji i najviša liga u sustavu talijanskih nogometnih liga. U svojem sadašnjem nacionalnom ligaškom formatu, u kojem svatko igra sa svakim, osnovana je 1929. godine, a klubovi iz nje ispadaju u Serie B i ulaze u nju iz te lige. Natjecanje organizira Lega Serie A, a prvaci osvajaju Scudetto i trofej Coppa Campioni d’Italia. Serie A jedna je od vodećih europskih nacionalnih liga te okuplja velike klubove poput Juventusa, Intera, Milana, Napolija i Rome. Najtrofejnija momčad u povijesti natjecanja je Juventus.</desc>
-  </programme>
-  <programme start="20261225080000 +0100" stop="20261225100000 +0100" channel="AS Premium 2.ba">
+  <programme start="20261226060000 +0100" stop="20261226080000 +0100" channel="AS Premium 2.ba">
     <title lang="bs">ITALIJANSKI SUPERKUP: Inter - Lazio, snimak 22.12., fudbal</title>
     <desc lang="bs">Italijanski superkup je godišnje takmičenje u muškom nogometu u Italiji, osnovano 1988. godine, koje organizuje Lega Serie A. Tradicionalno se u njemu sastaju aktuelni prvak Serie A i osvajač Kupa Italije, a takmičenje se održavalo i u formatu s četiri ekipe, uz učešće drugoplasiranih ekipa iz oba takmičenja. Održavano je na raznim lokacijama u Italiji i inostranstvu, uključujući Saudijsku Arabiju, Katar i Kinu.</desc>
   </programme>
-  <programme start="20261225100000 +0100" stop="20261225120000 +0100" channel="AS Premium 2.ba">
+  <programme start="20261226080000 +0100" stop="20261226100000 +0100" channel="AS Premium 2.ba">
     <title lang="bs">ITALIJANSKA LIGA: Atalanta - Napoli, snimak 20.12., fudbal</title>
     <desc lang="bs">Serie A najviši je rang profesionalnog nogometa u Italiji i najviša liga u sustavu talijanskih nogometnih liga. U svojem sadašnjem nacionalnom ligaškom formatu, u kojem svatko igra sa svakim, osnovana je 1929. godine, a klubovi iz nje ispadaju u Serie B i ulaze u nju iz te lige. Natjecanje organizira Lega Serie A, a prvaci osvajaju Scudetto i trofej Coppa Campioni d’Italia. Serie A jedna je od vodećih europskih nacionalnih liga te okuplja velike klubove poput Juventusa, Intera, Milana, Napolija i Rome. Najtrofejnija momčad u povijesti natjecanja je Juventus.</desc>
   </programme>
-  <programme start="20261225120000 +0100" stop="20261225140000 +0100" channel="AS Premium 2.ba">
+  <programme start="20261226100000 +0100" stop="20261226120000 +0100" channel="AS Premium 2.ba">
     <title lang="bs">ITALIJANSKA LIGA: Sassuolo - Parma, snimak 19.12., fudbal</title>
     <desc lang="bs">Serie A najviši je rang profesionalnog nogometa u Italiji i najviša liga u sustavu talijanskih nogometnih liga. U svojem sadašnjem nacionalnom ligaškom formatu, u kojem svatko igra sa svakim, osnovana je 1929. godine, a klubovi iz nje ispadaju u Serie B i ulaze u nju iz te lige. Natjecanje organizira Lega Serie A, a prvaci osvajaju Scudetto i trofej Coppa Campioni d’Italia. Serie A jedna je od vodećih europskih nacionalnih liga te okuplja velike klubove poput Juventusa, Intera, Milana, Napolija i Rome. Najtrofejnija momčad u povijesti natjecanja je Juventus.</desc>
   </programme>
-  <programme start="20261225140000 +0100" stop="20261225160000 +0100" channel="AS Premium 2.ba">
+  <programme start="20261226120000 +0100" stop="20261226140000 +0100" channel="AS Premium 2.ba">
     <title lang="bs">ITALIJANSKA LIGA: Milan - Como, snimak 19.12., fudbal</title>
     <desc lang="bs">Serie A najviši je rang profesionalnog nogometa u Italiji i najviša liga u sustavu talijanskih nogometnih liga. U svojem sadašnjem nacionalnom ligaškom formatu, u kojem svatko igra sa svakim, osnovana je 1929. godine, a klubovi iz nje ispadaju u Serie B i ulaze u nju iz te lige. Natjecanje organizira Lega Serie A, a prvaci osvajaju Scudetto i trofej Coppa Campioni d’Italia. Serie A jedna je od vodećih europskih nacionalnih liga te okuplja velike klubove poput Juventusa, Intera, Milana, Napolija i Rome. Najtrofejnija momčad u povijesti natjecanja je Juventus.</desc>
   </programme>
-  <programme start="20261225160000 +0100" stop="20261225180000 +0100" channel="AS Premium 2.ba">
-    <title lang="bs">ITALIJANSKA LIGA: Roma - Juventus, snimak 19.12., fudbal</title>
-    <desc lang="bs">Serie A najviši je rang profesionalnog nogometa u Italiji i najviša liga u sustavu talijanskih nogometnih liga. U svojem sadašnjem nacionalnom ligaškom formatu, u kojem svatko igra sa svakim, osnovana je 1929. godine, a klubovi iz nje ispadaju u Serie B i ulaze u nju iz te lige. Natjecanje organizira Lega Serie A, a prvaci osvajaju Scudetto i trofej Coppa Campioni d’Italia. Serie A jedna je od vodećih europskih nacionalnih liga te okuplja velike klubove poput Juventusa, Intera, Milana, Napolija i Rome. Najtrofejnija momčad u povijesti natjecanja je Juventus.</desc>
-  </programme>
-  <programme start="20261225180000 +0100" stop="20261225200000 +0100" channel="AS Premium 2.ba">
+  <programme start="20261226140000 +0100" stop="20261226160000 +0100" channel="AS Premium 2.ba">
     <title lang="bs">ITALIJANSKA LIGA: Torino - Cagliari, snimak 20.12., fudbal</title>
     <desc lang="bs">Serie A najviši je rang profesionalnog nogometa u Italiji i najviša liga u sustavu talijanskih nogometnih liga. U svojem sadašnjem nacionalnom ligaškom formatu, u kojem svatko igra sa svakim, osnovana je 1929. godine, a klubovi iz nje ispadaju u Serie B i ulaze u nju iz te lige. Natjecanje organizira Lega Serie A, a prvaci osvajaju Scudetto i trofej Coppa Campioni d’Italia. Serie A jedna je od vodećih europskih nacionalnih liga te okuplja velike klubove poput Juventusa, Intera, Milana, Napolija i Rome. Najtrofejnija momčad u povijesti natjecanja je Juventus.</desc>
   </programme>
-  <programme start="20261225200000 +0100" stop="20261225220000 +0100" channel="AS Premium 2.ba">
-    <title lang="bs">ITALIJANSKI SUPERKUP: Inter - Lazio, snimak 22.12., fudbal</title>
-    <desc lang="bs">Italijanski superkup je godišnje takmičenje u muškom nogometu u Italiji, osnovano 1988. godine, koje organizuje Lega Serie A. Tradicionalno se u njemu sastaju aktuelni prvak Serie A i osvajač Kupa Italije, a takmičenje se održavalo i u formatu s četiri ekipe, uz učešće drugoplasiranih ekipa iz oba takmičenja. Održavano je na raznim lokacijama u Italiji i inostranstvu, uključujući Saudijsku Arabiju, Katar i Kinu.</desc>
+  <programme start="20261226160000 +0100" stop="20261226180000 +0100" channel="AS Premium 2.ba">
+    <title lang="bs">ENGLESKA LIGA: Fulham - Brighton, fudbal</title>
+    <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
   </programme>
-  <programme start="20261225220000 +0100" stop="20261226000000 +0100" channel="AS Premium 2.ba">
-    <title lang="bs">ITALIJANSKA LIGA: Atalanta - Napoli, snimak 20.12., fudbal</title>
-    <desc lang="bs">Serie A najviši je rang profesionalnog nogometa u Italiji i najviša liga u sustavu talijanskih nogometnih liga. U svojem sadašnjem nacionalnom ligaškom formatu, u kojem svatko igra sa svakim, osnovana je 1929. godine, a klubovi iz nje ispadaju u Serie B i ulaze u nju iz te lige. Natjecanje organizira Lega Serie A, a prvaci osvajaju Scudetto i trofej Coppa Campioni d’Italia. Serie A jedna je od vodećih europskih nacionalnih liga te okuplja velike klubove poput Juventusa, Intera, Milana, Napolija i Rome. Najtrofejnija momčad u povijesti natjecanja je Juventus.</desc>
+  <programme start="20261226180000 +0100" stop="20261226183000 +0100" channel="AS Premium 2.ba">
+    <title lang="bs">Italijanska liga: Full Impact, fudbal, emisija</title>
+    <desc lang="bs">Smjelim uglovima snimanja i dinamičnom montažom, emisija dočarava uzbuđenje i napetost vikend utakmica, pružajući neuporediv pregled Serije A.</desc>
+  </programme>
+  <programme start="20261226183000 +0100" stop="20261226203000 +0100" channel="AS Premium 2.ba">
+    <title lang="bs">FRANCUSKA LIGA: Paris - Saint Quentin, košarka</title>
+    <desc lang="bs">LNB Élite je najviši rang muške profesionalne košarke u Francuskoj. Njeni počeci sežu u 1921. godinu, a organizuje je Ligue Nationale de Basket (LNB). U ligi se takmiči 16 profesionalnih klubova, a svaka ekipa tokom dvokružnog ligaškog dijela sezone odigra 30 utakmica. Nakon turnira za plasman u doigravanje slijedi doigravanje kojim se odlučuje o prvaku Francuske. Liga je sistemom promocije i ispadanja povezana s Élite 2, drugim rangom francuske profesionalne košarke.</desc>
+  </programme>
+  <programme start="20261226203000 +0100" stop="20261226223000 +0100" channel="AS Premium 2.ba">
+    <title lang="bs">FRANCUSKA LIGA: Asvel - Dijon, košarka</title>
+    <desc lang="bs">LNB Élite je najviši rang muške profesionalne košarke u Francuskoj. Njeni počeci sežu u 1921. godinu, a organizuje je Ligue Nationale de Basket (LNB). U ligi se takmiči 16 profesionalnih klubova, a svaka ekipa tokom dvokružnog ligaškog dijela sezone odigra 30 utakmica. Nakon turnira za plasman u doigravanje slijedi doigravanje kojim se odlučuje o prvaku Francuske. Liga je sistemom promocije i ispadanja povezana s Élite 2, drugim rangom francuske profesionalne košarke.</desc>
+  </programme>
+  <programme start="20261226223000 +0100" stop="20261226230000 +0100" channel="AS Premium 2.ba">
+    <title lang="bs">Sportske igre mladih</title>
+    <desc lang="bs">Sportske igre mladih pružaju djeci i mladima mogućnost da, potpuno besplatno, učestvuju u profesionalno organizovanim takmičenjima u 10 sportskih disciplina – mali nogomet, odbojka, ulična košarka, rukomet, odbojka na pijesku, tenis, stolni tenis, šah, utrka na 60m i graničar.</desc>
+  </programme>
+  <programme start="20261226230000 +0100" stop="20261226233000 +0100" channel="AS Premium 2.ba">
+    <title lang="bs">Italijanska liga: Full Impact, fudbal, emisija</title>
+    <desc lang="bs">Smjelim uglovima snimanja i dinamičnom montažom, emisija dočarava uzbuđenje i napetost vikend utakmica, pružajući neuporediv pregled Serije A.</desc>
+  </programme>
+  <programme start="20261226233000 +0100" stop="20261227000000 +0100" channel="AS Premium 2.ba">
+    <title lang="bs">Sportske igre mladih</title>
+    <desc lang="bs">Sportske igre mladih pružaju djeci i mladima mogućnost da, potpuno besplatno, učestvuju u profesionalno organizovanim takmičenjima u 10 sportskih disciplina – mali nogomet, odbojka, ulična košarka, rukomet, odbojka na pijesku, tenis, stolni tenis, šah, utrka na 60m i graničar.</desc>
   </programme>
   <channel id="AS Premium 3.ba">
     <display-name lang="bs">AS Premium 3</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/as_premium3.png"/>
   </channel>
-  <programme start="20261225000000 +0100" stop="20261225020000 +0100" channel="AS Premium 3.ba">
-    <title lang="bs">ŠPANSKA LIGA: Osasuna - Villarreal, snimak 19.12., fudbal</title>
-    <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
-  </programme>
-  <programme start="20261225020000 +0100" stop="20261225040000 +0100" channel="AS Premium 3.ba">
-    <title lang="bs">ŠPANSKA LIGA: Barcelona - Real Sociedad, snimak 19.12., fudbal</title>
-    <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
-  </programme>
-  <programme start="20261225040000 +0100" stop="20261225060000 +0100" channel="AS Premium 3.ba">
-    <title lang="bs">ŠPANSKA LIGA: Celta - Atletico Madrid, snimak 20.12., fudbal</title>
-    <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
-  </programme>
-  <programme start="20261225060000 +0100" stop="20261225080000 +0100" channel="AS Premium 3.ba">
-    <title lang="bs">ŠPANSKA LIGA: Ath. Bilbao - Betis, snimak 21.12., fudbal</title>
-    <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
-  </programme>
-  <programme start="20261225080000 +0100" stop="20261225100000 +0100" channel="AS Premium 3.ba">
-    <title lang="bs">ŠPANSKA LIGA: Alaves - Elche, snimak 20.12., fudbal</title>
-    <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
-  </programme>
-  <programme start="20261225100000 +0100" stop="20261225120000 +0100" channel="AS Premium 3.ba">
-    <title lang="bs">ŠPANSKA LIGA: Deportivo - Real Madrid, snimak 20.12., fudbal</title>
-    <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
-  </programme>
-  <programme start="20261225120000 +0100" stop="20261225140000 +0100" channel="AS Premium 3.ba">
+  <programme start="20261226000000 +0100" stop="20261226020000 +0100" channel="AS Premium 3.ba">
     <title lang="bs">ŠPANSKA LIGA: Valencia - Espanyol, snimak 19.12., fudbal</title>
     <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
   </programme>
-  <programme start="20261225140000 +0100" stop="20261225160000 +0100" channel="AS Premium 3.ba">
+  <programme start="20261226020000 +0100" stop="20261226040000 +0100" channel="AS Premium 3.ba">
     <title lang="bs">ŠPANSKA LIGA: Osasuna - Villarreal, snimak 19.12., fudbal</title>
     <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
   </programme>
-  <programme start="20261225160000 +0100" stop="20261225180000 +0100" channel="AS Premium 3.ba">
+  <programme start="20261226040000 +0100" stop="20261226060000 +0100" channel="AS Premium 3.ba">
     <title lang="bs">ŠPANSKA LIGA: Barcelona - Real Sociedad, snimak 19.12., fudbal</title>
     <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
   </programme>
-  <programme start="20261225180000 +0100" stop="20261225200000 +0100" channel="AS Premium 3.ba">
+  <programme start="20261226060000 +0100" stop="20261226080000 +0100" channel="AS Premium 3.ba">
+    <title lang="bs">ŠPANSKA LIGA: Barcelona - Real Sociedad, snimak 19.12., fudbal</title>
+    <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
+  </programme>
+  <programme start="20261226080000 +0100" stop="20261226100000 +0100" channel="AS Premium 3.ba">
     <title lang="bs">ŠPANSKA LIGA: Celta - Atletico Madrid, snimak 20.12., fudbal</title>
     <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
   </programme>
-  <programme start="20261225200000 +0100" stop="20261225220000 +0100" channel="AS Premium 3.ba">
+  <programme start="20261226100000 +0100" stop="20261226120000 +0100" channel="AS Premium 3.ba">
     <title lang="bs">ŠPANSKA LIGA: Alaves - Elche, snimak 20.12., fudbal</title>
     <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
   </programme>
-  <programme start="20261225220000 +0100" stop="20261226000000 +0100" channel="AS Premium 3.ba">
+  <programme start="20261226120000 +0100" stop="20261226140000 +0100" channel="AS Premium 3.ba">
     <title lang="bs">ŠPANSKA LIGA: Deportivo - Real Madrid, snimak 20.12., fudbal</title>
+    <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
+  </programme>
+  <programme start="20261226140000 +0100" stop="20261226160000 +0100" channel="AS Premium 3.ba">
+    <title lang="bs">ŠPANSKA LIGA: Ath. Bilbao - Betis, snimak 21.12., fudbal</title>
+    <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
+  </programme>
+  <programme start="20261226160000 +0100" stop="20261226180000 +0100" channel="AS Premium 3.ba">
+    <title lang="bs">ENGLESKA LIGA: Ipswich - Brentford, fudbal</title>
+    <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
+  </programme>
+  <programme start="20261226180000 +0100" stop="20261226183000 +0100" channel="AS Premium 3.ba">
+    <title lang="bs">Španska liga: La Liga Rookies, fudbal, emisija</title>
+    <desc lang="bs">Priče iza kulisa o igračima u usponu i budućim zvijezdama LaLige.</desc>
+  </programme>
+  <programme start="20261226183000 +0100" stop="20261226190000 +0100" channel="AS Premium 3.ba">
+    <title lang="bs">Španska liga: La Liga Rookies, fudbal, emisija</title>
+    <desc lang="bs">Priče iza kulisa o igračima u usponu i budućim zvijezdama LaLige.</desc>
+  </programme>
+  <programme start="20261226190000 +0100" stop="20261226210000 +0100" channel="AS Premium 3.ba">
+    <title lang="bs">ITALINASKA LIGA: Piacenza - Trentino, odbojka</title>
+    <desc lang="bs">SuperLega je najviša razina klupskog natjecanja u talijanskoj profesionalnoj muškoj odbojci.</desc>
+  </programme>
+  <programme start="20261226210000 +0100" stop="20261226213000 +0100" channel="AS Premium 3.ba">
+    <title lang="bs">Španska liga: La Liga Rookies, fudbal, emisija</title>
+    <desc lang="bs">Priče iza kulisa o igračima u usponu i budućim zvijezdama LaLige.</desc>
+  </programme>
+  <programme start="20261226213000 +0100" stop="20261226220000 +0100" channel="AS Premium 3.ba">
+    <title lang="bs">Španska liga: La Liga Rookies, fudbal, emisija</title>
+    <desc lang="bs">Priče iza kulisa o igračima u usponu i budućim zvijezdama LaLige.</desc>
+  </programme>
+  <programme start="20261226220000 +0100" stop="20261227000000 +0100" channel="AS Premium 3.ba">
+    <title lang="bs">ŠPANSKA LIGA: Alaves - Elche, snimak 20.12., fudbal</title>
     <desc lang="bs">LaLiga je najviši rang španjolskog muškog profesionalnog klupskog nogometa, osnovan 1929. godine. Okuplja 20 klubova iz cijele Španjolske, uključujući međunarodno poznate momčadi poput Real Madrida, Barcelone i Atlético de Madrida. Natjecanje se igra dvokružnim ligaškim sustavom, u kojem svaki klub sa svakim protivnikom igra kod kuće i u gostima, odnosno ukupno 38 utakmica tijekom sezone. Momčad koja osvoji najviše bodova postaje prvak Španjolske, a konačni poredak određuje mjesta koja vode u UEFA-ina klupska natjecanja te ispadanje triju najlošije plasiranih klubova u drugi rang natjecanja, Segundu División.</desc>
   </programme>
   <channel id="Arena Sport 1.ba">
     <display-name lang="bs">Arena Sport 1</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/arena1.png"/>
   </channel>
-  <programme start="20261225000000 +0100" stop="20261225020000 +0100" channel="Arena Sport 1.ba">
-    <title lang="bs">ENGLESKA LIGA: Manchester City - Hull, snimak 19.12., fudbal</title>
-    <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
-  </programme>
-  <programme start="20261225020000 +0100" stop="20261225021500 +0100" channel="Arena Sport 1.ba">
+  <programme start="20261226013000 +0100" stop="20261226020000 +0100" channel="Arena Sport 1.ba">
     <title lang="bs">Premier League Stories: Engleska liga, emisija</title>
     <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
   </programme>
-  <programme start="20261225021500 +0100" stop="20261225051500 +0100" channel="Arena Sport 1.ba">
-    <title lang="bs">NFL: Philadelphia - Houston, američki fudbal</title>
-    <desc lang="bs">NFL je vodeća profesionalna liga američkog fudbala u Sjedinjenim Američkim Državama. Osnovana je 1920. godine i okuplja 32 franšize podijeljene u dvije konferencije, AFC i NFC, od kojih svaka ima četiri divizije. Svaki tim igra 17 utakmica u regularnoj sezoni, a sedam timova iz svake konferencije plasira se u doigravanje po sistemu ispadanja. Takmičenje kulminira Super Bowlom, u kojem se prvaci konferencija bore za prestižni trofej Vincea Lombardija.</desc>
+  <programme start="20261226020000 +0100" stop="20261226043000 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">NBA: Minnesota - Oklahoma City, košarka</title>
+    <desc lang="bs">NBA je najistaknutija muška profesionalna košarkaška liga u Sjevernoj Americi, a ujedno se smatra glavnom muškom profesionalnom ligom u cijelom svijetu.</desc>
   </programme>
-  <programme start="20261225051500 +0100" stop="20261225060000 +0100" channel="Arena Sport 1.ba">
-    <title lang="bs">Premier League Stories: Engleska liga, emisija</title>
-    <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
+  <programme start="20261226043000 +0100" stop="20261226070000 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">NBA: GOLDEN STATE - DENVER, košarka</title>
+    <desc lang="bs">NBA je najistaknutija muška profesionalna košarkaška liga u Sjevernoj Americi, a ujedno se smatra glavnom muškom profesionalnom ligom u cijelom svijetu.</desc>
   </programme>
-  <programme start="20261225060000 +0100" stop="20261225080000 +0100" channel="Arena Sport 1.ba">
+  <programme start="20261226070000 +0100" stop="20261226090000 +0100" channel="Arena Sport 1.ba">
     <title lang="bs">ENGLESKA LIGA: Liverpool - Tottenham, snimak 19.12., fudbal</title>
     <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
   </programme>
-  <programme start="20261225080000 +0100" stop="20261225100000 +0100" channel="Arena Sport 1.ba">
+  <programme start="20261226090000 +0100" stop="20261226110000 +0100" channel="Arena Sport 1.ba">
     <title lang="bs">ENGLESKA LIGA: Nottingham - Everton, snimak 20.12., fudbal</title>
     <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
   </programme>
-  <programme start="20261225100000 +0100" stop="20261225120000 +0100" channel="Arena Sport 1.ba">
-    <title lang="bs">ENGLESKA LIGA: Arsenal - Manchester United, snimak 20.12., fudbal</title>
+  <programme start="20261226110000 +0100" stop="20261226130000 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">TURSKA LIGA: Gebze - Halkbank, odbojka</title>
+    <desc lang="bs">Turska muška odbojkaška liga je najviša profesionalna muška odbojkaška liga u Turskoj.</desc>
+  </programme>
+  <programme start="20261226130000 +0100" stop="20261226133000 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">Premier League Stories: Engleska liga, emisija</title>
+    <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
+  </programme>
+  <programme start="20261226133000 +0100" stop="20261226153000 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">ENGLESKA 2. LIGA: Sheffield United - Middlesbrough, fudbal</title>
+    <desc lang="bs">EFL Championship je drugi najviši rang muškog profesionalnog klupskog nogometa u Engleskoj i Velsu, koji organizuje Engleska nogometna liga (EFL), a nalazi se neposredno ispod Premier lige. Takmičenje je osnovano 1892. godine kao Druga divizija, a 2004. preimenovano u Championship. U njemu učestvuju 24 kluba koja u regularnom dijelu sezone igraju po 46 utakmica, po jednu kod kuće i u gostima protiv svakog protivnika. Prvoplasirana ekipa osvaja titulu prvaka, a dvije najbolje plasirane ekipe automatski ulaze u Premier ligu. Od sezone 2026/27. klubovi koji završe na pozicijama od treće do osme učestvuju u proširenom doigravanju za plasman u viši rang, koje se završava finalom na stadionu Wembley, gdje se odlučuje o trećoj ekipi koja ulazi u Premier ligu, dok tri posljednjeplasirana kluba ispadaju u EFL League One.</desc>
+  </programme>
+  <programme start="20261226153000 +0100" stop="20261226160000 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">Premier League Stories: Engleska liga, emisija</title>
+    <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
+  </programme>
+  <programme start="20261226160000 +0100" stop="20261226180000 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">ENGLESKA LIGA: Everton - Sunderland, fudbal</title>
     <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
   </programme>
-  <programme start="20261225120000 +0100" stop="20261225140000 +0100" channel="Arena Sport 1.ba">
-    <title lang="bs">ENGLESKA LIGA: Leeds - Fulham, snimak 19.12., fudbal</title>
-    <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
+  <programme start="20261226180000 +0100" stop="20261226184500 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">Premier League Stories: Engleska liga, emisija</title>
+    <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
   </programme>
-  <programme start="20261225140000 +0100" stop="20261225160000 +0100" channel="Arena Sport 1.ba">
-    <title lang="bs">ENGLESKA LIGA: Chelsea - Aston Villa, snimak 21.12., fudbal</title>
-    <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
+  <programme start="20261226184500 +0100" stop="20261226204500 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">ŠKOTSKA LIGA: Kilmarnock - Rangers, fudbal</title>
+    <desc lang="bs">Škotski Premiership najviši je rang muškog profesionalnog klupskog nogometa u Škotskoj, a organizira ga Škotska profesionalna nogometna liga (SPFL). U sadašnjem je obliku osnovan 2013., dok povijest škotskog prvoligaškog prvenstva seže do 1890. U ligi se natječe 12 klubova, a svaki tijekom sezone odigra 38 utakmica. Klubovi najprije igraju međusobno po tri puta, a zatim se dijele u skupinu šest najbolje plasiranih i skupinu šest najslabije plasiranih momčadi te odigraju još pet utakmica. Natjecanje određuje škotskog državnog prvaka, klubove koji ostvaruju pravo nastupa u UEFA-inim klupskim natjecanjima te ispadanje u drugi rang, Škotski Championship. Posljednjeplasirana momčad ispada izravno, dok pretposljednja igra doigravanje za ostanak u ligi.</desc>
   </programme>
-  <programme start="20261225160000 +0100" stop="20261225180000 +0100" channel="Arena Sport 1.ba">
-    <title lang="bs">ENGLESKA LIGA: Manchester City - Hull, snimak 19.12., fudbal</title>
-    <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
+  <programme start="20261226204500 +0100" stop="20261226211500 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">Premier League Stories: Engleska liga, emisija</title>
+    <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
   </programme>
-  <programme start="20261225180000 +0100" stop="20261225203000 +0100" channel="Arena Sport 1.ba">
-    <title lang="bs">NBA: New York - San Antonio, košarka</title>
-    <desc lang="bs">NBA je najistaknutija muška profesionalna košarkaška liga u Sjevernoj Americi, a ujedno se smatra glavnom muškom profesionalnom ligom u cijelom svijetu.</desc>
-  </programme>
-  <programme start="20261225203000 +0100" stop="20261225230000 +0100" channel="Arena Sport 1.ba">
-    <title lang="bs">NBA: Boston - Miami, košarka</title>
-    <desc lang="bs">NBA je najistaknutija muška profesionalna košarkaška liga u Sjevernoj Americi, a ujedno se smatra glavnom muškom profesionalnom ligom u cijelom svijetu.</desc>
+  <programme start="20261226211500 +0100" stop="20261226222500 +0100" channel="Arena Sport 1.ba">
+    <title lang="bs">Premier League Stories: Engleska liga, emisija</title>
+    <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
   </programme>
   <channel id="Arena Sport 2.ba">
     <display-name lang="bs">Arena Sport 2</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/arena2.png"/>
   </channel>
-  <programme start="20261225000000 +0100" stop="20261225020000 +0100" channel="Arena Sport 2.ba">
-    <title lang="bs">ABA 2: Zlatibor - Virtus ZG, snimak 23.12., košarka</title>
-    <desc lang="bs">Druga ABA liga, također kao i ABA 2 liga je liga drugog stupnja košarkaške regionalne ABA lige, u kojoj nastupaju klubovi iz Bosne i Hercegovine, Crne Gore, Hrvatske, Makedonije, Slovenije i Srbije.</desc>
-  </programme>
-  <programme start="20261225020000 +0100" stop="20261225040000 +0100" channel="Arena Sport 2.ba">
+  <programme start="20261226000000 +0100" stop="20261226020000 +0100" channel="Arena Sport 2.ba">
     <title lang="bs">ABA 2: Basket Živinice - Primorje, snimak 24.12., košarka</title>
     <desc lang="bs">Druga ABA liga, također kao i ABA 2 liga je liga drugog stupnja košarkaške regionalne ABA lige, u kojoj nastupaju klubovi iz Bosne i Hercegovine, Crne Gore, Hrvatske, Makedonije, Slovenije i Srbije.</desc>
   </programme>
-  <programme start="20261225040000 +0100" stop="20261225060000 +0100" channel="Arena Sport 2.ba">
+  <programme start="20261226020000 +0100" stop="20261226040000 +0100" channel="Arena Sport 2.ba">
     <title lang="bs">ABA 2: Vojvodina - Mornar, snimak 24.12., košarka</title>
     <desc lang="bs">Druga ABA liga, također kao i ABA 2 liga je liga drugog stupnja košarkaške regionalne ABA lige, u kojoj nastupaju klubovi iz Bosne i Hercegovine, Crne Gore, Hrvatske, Makedonije, Slovenije i Srbije.</desc>
   </programme>
-  <programme start="20261225060000 +0100" stop="20261225080000 +0100" channel="Arena Sport 2.ba">
+  <programme start="20261226040000 +0100" stop="20261226060000 +0100" channel="Arena Sport 2.ba">
     <title lang="bs">ABA 2: Šenčur - Borac, snimak 23.12., košarka</title>
     <desc lang="bs">Druga ABA liga, također kao i ABA 2 liga je liga drugog stupnja košarkaške regionalne ABA lige, u kojoj nastupaju klubovi iz Bosne i Hercegovine, Crne Gore, Hrvatske, Makedonije, Slovenije i Srbije.</desc>
   </programme>
-  <programme start="20261225080000 +0100" stop="20261225100000 +0100" channel="Arena Sport 2.ba">
+  <programme start="20261226060000 +0100" stop="20261226080000 +0100" channel="Arena Sport 2.ba">
     <title lang="bs">ABA 2: Zlatibor - Virtus ZG, snimak 23.12., košarka</title>
     <desc lang="bs">Druga ABA liga, također kao i ABA 2 liga je liga drugog stupnja košarkaške regionalne ABA lige, u kojoj nastupaju klubovi iz Bosne i Hercegovine, Crne Gore, Hrvatske, Makedonije, Slovenije i Srbije.</desc>
   </programme>
-  <programme start="20261225100000 +0100" stop="20261225120000 +0100" channel="Arena Sport 2.ba">
+  <programme start="20261226080000 +0100" stop="20261226100000 +0100" channel="Arena Sport 2.ba">
     <title lang="bs">ABA 2: Basket Živinice - Primorje, snimak 24.12., košarka</title>
     <desc lang="bs">Druga ABA liga, također kao i ABA 2 liga je liga drugog stupnja košarkaške regionalne ABA lige, u kojoj nastupaju klubovi iz Bosne i Hercegovine, Crne Gore, Hrvatske, Makedonije, Slovenije i Srbije.</desc>
   </programme>
-  <programme start="20261225120000 +0100" stop="20261225140000 +0100" channel="Arena Sport 2.ba">
-    <title lang="bs">ABA 2: Vojvodina - Mornar, snimak 24.12., košarka</title>
-    <desc lang="bs">Druga ABA liga, također kao i ABA 2 liga je liga drugog stupnja košarkaške regionalne ABA lige, u kojoj nastupaju klubovi iz Bosne i Hercegovine, Crne Gore, Hrvatske, Makedonije, Slovenije i Srbije.</desc>
-  </programme>
-  <programme start="20261225140000 +0100" stop="20261225160000 +0100" channel="Arena Sport 2.ba">
-    <title lang="bs">ABA 2: Šenčur - Borac, snimak 23.12., košarka</title>
-    <desc lang="bs">Druga ABA liga, također kao i ABA 2 liga je liga drugog stupnja košarkaške regionalne ABA lige, u kojoj nastupaju klubovi iz Bosne i Hercegovine, Crne Gore, Hrvatske, Makedonije, Slovenije i Srbije.</desc>
-  </programme>
-  <programme start="20261225160000 +0100" stop="20261225163000 +0100" channel="Arena Sport 2.ba">
-    <title lang="bs">Autoshop magazin, Automoto, emisija</title>
-    <desc lang="bs">U emisiji "Autoshop magazin" saznajte sve o automobilima.</desc>
-  </programme>
-  <programme start="20261225163000 +0100" stop="20261225170000 +0100" channel="Arena Sport 2.ba">
-    <title lang="bs">Autoshop magazin, Automoto, emisija</title>
-    <desc lang="bs">U emisiji "Autoshop magazin" saznajte sve o automobilima.</desc>
-  </programme>
-  <programme start="20261225170000 +0100" stop="20261225190000 +0100" channel="Arena Sport 2.ba">
-    <title lang="bs">TURSKA LIGA: Bahcesehir - Trabzonspor, košarka</title>
-    <desc lang="bs">Turska košarkaška Superliga je najviši razred turskog košarkaškog natjecanja.Liga je osnovana 1966., tako što je zamijenila dotadašnje Tursko košarkaško prvenstvo između vodećih klubova iz Istanbula, Izmira i Ankare.</desc>
-  </programme>
-  <programme start="20261225190000 +0100" stop="20261225193000 +0100" channel="Arena Sport 2.ba">
-    <title lang="bs">Autoshop magazin, Automoto, emisija</title>
-    <desc lang="bs">U emisiji "Autoshop magazin" saznajte sve o automobilima.</desc>
-  </programme>
-  <programme start="20261225193000 +0100" stop="20261225200000 +0100" channel="Arena Sport 2.ba">
-    <title lang="bs">Autoshop magazin, Automoto, emisija</title>
-    <desc lang="bs">U emisiji "Autoshop magazin" saznajte sve o automobilima.</desc>
-  </programme>
-  <programme start="20261225200000 +0100" stop="20261225220000 +0100" channel="Arena Sport 2.ba">
+  <programme start="20261226100000 +0100" stop="20261226120000 +0100" channel="Arena Sport 2.ba">
     <title lang="bs">ABA: Dubai - Bosna, snimak 25.12., košarka</title>
     <desc lang="bs">ABA liga je međunarodno profesionalno košarkaško takmičenje za muškarce osnovano 2001. godine, koje okuplja vodeće klubove iz zemalja bivše Jugoslavije i sve veći broj ekipa iz drugih dijelova Evrope i Ujedinjenih Arapskih Emirata. U sezoni učestvuje 20 klubova podijeljenih u dvije grupe po deset, koji u regularnom dijelu igraju međusobno kod kuće i u gostima. Nakon toga slijedi faza Top 8 za četiri najbolje plasirane ekipe iz svake grupe te odvojena faza borbe za opstanak za preostale klubove, uz prenošenje prethodnih rezultata. Utakmice doigravanja za plasman u plej-of određuju posljednje učesnike plej-ofa, nakon čega se osam ekipa nadmeće u četvrtfinalnim serijama na dvije pobjede. Sezona završava završnim turnirom četiri najbolje ekipe, na kojem se odlučuje o regionalnom prvaku.</desc>
   </programme>
-  <programme start="20261225220000 +0100" stop="20261226000000 +0100" channel="Arena Sport 2.ba">
-    <title lang="bs">ABA 2: Zlatibor - Virtus ZG, snimak 23.12., košarka</title>
-    <desc lang="bs">Druga ABA liga, također kao i ABA 2 liga je liga drugog stupnja košarkaške regionalne ABA lige, u kojoj nastupaju klubovi iz Bosne i Hercegovine, Crne Gore, Hrvatske, Makedonije, Slovenije i Srbije.</desc>
+  <programme start="20261226120000 +0100" stop="20261226123000 +0100" channel="Arena Sport 2.ba">
+    <title lang="bs">Autoshop magazin, Automoto, emisija</title>
+    <desc lang="bs">U emisiji "Autoshop magazin" saznajte sve o automobilima.</desc>
+  </programme>
+  <programme start="20261226123000 +0100" stop="20261226130000 +0100" channel="Arena Sport 2.ba">
+    <title lang="bs">Autoshop magazin, Automoto, emisija</title>
+    <desc lang="bs">U emisiji "Autoshop magazin" saznajte sve o automobilima.</desc>
+  </programme>
+  <programme start="20261226130000 +0100" stop="20261226133000 +0100" channel="Arena Sport 2.ba">
+    <title lang="bs">Autoshop magazin, Automoto, emisija</title>
+    <desc lang="bs">U emisiji "Autoshop magazin" saznajte sve o automobilima.</desc>
+  </programme>
+  <programme start="20261226133000 +0100" stop="20261226153000 +0100" channel="Arena Sport 2.ba">
+    <title lang="bs">TURSKA LIGA: GALATASARAY - TURK TELEKOM, košarka</title>
+    <desc lang="bs">Turska košarkaška Superliga je najviši razred turskog košarkaškog natjecanja.Liga je osnovana 1966., tako što je zamijenila dotadašnje Tursko košarkaško prvenstvo između vodećih klubova iz Istanbula, Izmira i Ankare.</desc>
+  </programme>
+  <programme start="20261226153000 +0100" stop="20261226160000 +0100" channel="Arena Sport 2.ba">
+    <title lang="bs">Autoshop magazin, Automoto, emisija</title>
+    <desc lang="bs">U emisiji "Autoshop magazin" saznajte sve o automobilima.</desc>
+  </programme>
+  <programme start="20261226160000 +0100" stop="20261226180000 +0100" channel="Arena Sport 2.ba">
+    <title lang="bs">ABA LIGA: CLUJ - PARTIZAN, košarka</title>
+    <desc lang="bs">ABA liga je međunarodno profesionalno košarkaško takmičenje za muškarce osnovano 2001. godine, koje okuplja vodeće klubove iz zemalja bivše Jugoslavije i sve veći broj ekipa iz drugih dijelova Evrope i Ujedinjenih Arapskih Emirata. U sezoni učestvuje 20 klubova podijeljenih u dvije grupe po deset, koji u regularnom dijelu igraju međusobno kod kuće i u gostima. Nakon toga slijedi faza Top 8 za četiri najbolje plasirane ekipe iz svake grupe te odvojena faza borbe za opstanak za preostale klubove, uz prenošenje prethodnih rezultata. Utakmice doigravanja za plasman u plej-of određuju posljednje učesnike plej-ofa, nakon čega se osam ekipa nadmeće u četvrtfinalnim serijama na dvije pobjede. Sezona završava završnim turnirom četiri najbolje ekipe, na kojem se odlučuje o regionalnom prvaku.</desc>
+  </programme>
+  <programme start="20261226180000 +0100" stop="20261226200000 +0100" channel="Arena Sport 2.ba">
+    <title lang="bs">ABA: Budućnost - FMP, košarka</title>
+    <desc lang="bs">ABA liga je međunarodno profesionalno košarkaško takmičenje za muškarce osnovano 2001. godine, koje okuplja vodeće klubove iz zemalja bivše Jugoslavije i sve veći broj ekipa iz drugih dijelova Evrope i Ujedinjenih Arapskih Emirata. U sezoni učestvuje 20 klubova podijeljenih u dvije grupe po deset, koji u regularnom dijelu igraju međusobno kod kuće i u gostima. Nakon toga slijedi faza Top 8 za četiri najbolje plasirane ekipe iz svake grupe te odvojena faza borbe za opstanak za preostale klubove, uz prenošenje prethodnih rezultata. Utakmice doigravanja za plasman u plej-of određuju posljednje učesnike plej-ofa, nakon čega se osam ekipa nadmeće u četvrtfinalnim serijama na dvije pobjede. Sezona završava završnim turnirom četiri najbolje ekipe, na kojem se odlučuje o regionalnom prvaku.</desc>
+  </programme>
+  <programme start="20261226200000 +0100" stop="20261226220000 +0100" channel="Arena Sport 2.ba">
+    <title lang="bs">ABA: Dubai - Bosna, snimak 25.12., košarka</title>
+    <desc lang="bs">ABA liga je međunarodno profesionalno košarkaško takmičenje za muškarce osnovano 2001. godine, koje okuplja vodeće klubove iz zemalja bivše Jugoslavije i sve veći broj ekipa iz drugih dijelova Evrope i Ujedinjenih Arapskih Emirata. U sezoni učestvuje 20 klubova podijeljenih u dvije grupe po deset, koji u regularnom dijelu igraju međusobno kod kuće i u gostima. Nakon toga slijedi faza Top 8 za četiri najbolje plasirane ekipe iz svake grupe te odvojena faza borbe za opstanak za preostale klubove, uz prenošenje prethodnih rezultata. Utakmice doigravanja za plasman u plej-of određuju posljednje učesnike plej-ofa, nakon čega se osam ekipa nadmeće u četvrtfinalnim serijama na dvije pobjede. Sezona završava završnim turnirom četiri najbolje ekipe, na kojem se odlučuje o regionalnom prvaku.</desc>
+  </programme>
+  <programme start="20261226220000 +0100" stop="20261227000000 +0100" channel="Arena Sport 2.ba">
+    <title lang="bs">ABA: Cluj - Partizan, snimak 26.12., košarka</title>
+    <desc lang="bs">ABA liga je međunarodno profesionalno košarkaško takmičenje za muškarce osnovano 2001. godine, koje okuplja vodeće klubove iz zemalja bivše Jugoslavije i sve veći broj ekipa iz drugih dijelova Evrope i Ujedinjenih Arapskih Emirata. U sezoni učestvuje 20 klubova podijeljenih u dvije grupe po deset, koji u regularnom dijelu igraju međusobno kod kuće i u gostima. Nakon toga slijedi faza Top 8 za četiri najbolje plasirane ekipe iz svake grupe te odvojena faza borbe za opstanak za preostale klubove, uz prenošenje prethodnih rezultata. Utakmice doigravanja za plasman u plej-of određuju posljednje učesnike plej-ofa, nakon čega se osam ekipa nadmeće u četvrtfinalnim serijama na dvije pobjede. Sezona završava završnim turnirom četiri najbolje ekipe, na kojem se odlučuje o regionalnom prvaku.</desc>
   </programme>
   <channel id="Arena Sport 3.ba">
     <display-name lang="bs">Arena Sport 3</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/arena3.png"/>
   </channel>
-  <programme start="20261225000000 +0100" stop="20261225020000 +0100" channel="Arena Sport 3.ba">
-    <title lang="bs">MozzartBet Superliga: OFK Beograd - Vojvodina, snimak 01.11., fudbal</title>
-    <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
-  </programme>
-  <programme start="20261225020000 +0100" stop="20261225040000 +0100" channel="Arena Sport 3.ba">
+  <programme start="20261226000000 +0100" stop="20261226020000 +0100" channel="Arena Sport 3.ba">
     <title lang="bs">MozzartBet Superliga: Radnički 1923 - Crvena zvezda, snimak 10.10., fudbal</title>
     <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
   </programme>
-  <programme start="20261225040000 +0100" stop="20261225060000 +0100" channel="Arena Sport 3.ba">
+  <programme start="20261226020000 +0100" stop="20261226040000 +0100" channel="Arena Sport 3.ba">
     <title lang="bs">MozzartBet Superliga: Partizan - Čukarički, snimak 24.10., fudbal</title>
     <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
   </programme>
-  <programme start="20261225060000 +0100" stop="20261225080000 +0100" channel="Arena Sport 3.ba">
-    <title lang="bs">MozzartBet Superliga: Crvena zvezda - Radnik, snimak 21.11., fudbal</title>
-    <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
-  </programme>
-  <programme start="20261225080000 +0100" stop="20261225100000 +0100" channel="Arena Sport 3.ba">
-    <title lang="bs">MozzartBet Superliga: Partizan - Radnički, snimak 28.11., fudbal</title>
-    <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
-  </programme>
-  <programme start="20261225100000 +0100" stop="20261225120000 +0100" channel="Arena Sport 3.ba">
-    <title lang="bs">MozzartBet Superliga: OFK Beograd - Vojvodina, snimak 01.11., fudbal</title>
-    <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
-  </programme>
-  <programme start="20261225120000 +0100" stop="20261225140000 +0100" channel="Arena Sport 3.ba">
-    <title lang="bs">MozzartBet Superliga: Radnički 1923 - Crvena zvezda, snimak 10.10., fudbal</title>
-    <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
-  </programme>
-  <programme start="20261225140000 +0100" stop="20261225160000 +0100" channel="Arena Sport 3.ba">
-    <title lang="bs">MozzartBet Superliga: Partizan - Čukarički, snimak 24.10., fudbal</title>
-    <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
-  </programme>
-  <programme start="20261225160000 +0100" stop="20261225180000 +0100" channel="Arena Sport 3.ba">
+  <programme start="20261226040000 +0100" stop="20261226060000 +0100" channel="Arena Sport 3.ba">
     <title lang="bs">MozzartBet Superliga: Mačva - Vojvodina, snimak 22.11., fudbal</title>
     <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
   </programme>
-  <programme start="20261225180000 +0100" stop="20261225200000 +0100" channel="Arena Sport 3.ba">
+  <programme start="20261226060000 +0100" stop="20261226080000 +0100" channel="Arena Sport 3.ba">
     <title lang="bs">MozzartBet Superliga: Crvena zvezda - Radnik, snimak 21.11., fudbal</title>
     <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
   </programme>
-  <programme start="20261225200000 +0100" stop="20261225220000 +0100" channel="Arena Sport 3.ba">
+  <programme start="20261226080000 +0100" stop="20261226100000 +0100" channel="Arena Sport 3.ba">
     <title lang="bs">MozzartBet Superliga: Partizan - Radnički, snimak 28.11., fudbal</title>
     <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
   </programme>
-  <programme start="20261225220000 +0100" stop="20261226000000 +0100" channel="Arena Sport 3.ba">
+  <programme start="20261226100000 +0100" stop="20261226120000 +0100" channel="Arena Sport 3.ba">
     <title lang="bs">MozzartBet Superliga: OFK Beograd - Vojvodina, snimak 01.11., fudbal</title>
+    <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
+  </programme>
+  <programme start="20261226120000 +0100" stop="20261226123000 +0100" channel="Arena Sport 3.ba">
+    <title lang="bs">Great Sporting Moments, emisija</title>
+    <desc lang="bs">Great Sporting Moments istražuje povijesne događaje koji su zauvijek urezani u naša sjećanja. Najveća imena u sportu diljem svijeta dijele svoje misli, mišljenja i sjećanja na ove povijesne trenutke.</desc>
+  </programme>
+  <programme start="20261226123000 +0100" stop="20261226143000 +0100" channel="Arena Sport 3.ba">
+    <title lang="bs">VTB: Lokomotiv - Uralmash, košarka</title>
+    <desc lang="bs">VTB United League je regionalna košarkaška liga na području istočne Europe, u kojoj sudjeluju uglavnom ruski klubovi te po jedan bjeloruski i kazahstanski.</desc>
+  </programme>
+  <programme start="20261226143000 +0100" stop="20261226150000 +0100" channel="Arena Sport 3.ba">
+    <title lang="bs">Great Sporting Moments, emisija</title>
+    <desc lang="bs">Great Sporting Moments istražuje povijesne događaje koji su zauvijek urezani u naša sjećanja. Najveća imena u sportu diljem svijeta dijele svoje misli, mišljenja i sjećanja na ove povijesne trenutke.</desc>
+  </programme>
+  <programme start="20261226150000 +0100" stop="20261226170000 +0100" channel="Arena Sport 3.ba">
+    <title lang="bs">MozzartBet Superliga: Radnički 1923 - Crvena zvezda, snimak 10.10., fudbal</title>
+    <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
+  </programme>
+  <programme start="20261226170000 +0100" stop="20261226190000 +0100" channel="Arena Sport 3.ba">
+    <title lang="bs">Turska liga: Galatasaray - Spor Toto, odbojka</title>
+    <desc lang="bs">Turska muška odbojkaška liga je najviša profesionalna muška odbojkaška liga u Turskoj.</desc>
+  </programme>
+  <programme start="20261226190000 +0100" stop="20261226193000 +0100" channel="Arena Sport 3.ba">
+    <title lang="bs">Great Sporting Moments, emisija</title>
+    <desc lang="bs">Great Sporting Moments istražuje povijesne događaje koji su zauvijek urezani u naša sjećanja. Najveća imena u sportu diljem svijeta dijele svoje misli, mišljenja i sjećanja na ove povijesne trenutke.</desc>
+  </programme>
+  <programme start="20261226193000 +0100" stop="20261226200000 +0100" channel="Arena Sport 3.ba">
+    <title lang="bs">Great Sporting Moments, emisija</title>
+    <desc lang="bs">Great Sporting Moments istražuje povijesne događaje koji su zauvijek urezani u naša sjećanja. Najveća imena u sportu diljem svijeta dijele svoje misli, mišljenja i sjećanja na ove povijesne trenutke.</desc>
+  </programme>
+  <programme start="20261226200000 +0100" stop="20261226220000 +0100" channel="Arena Sport 3.ba">
+    <title lang="bs">MozzartBet Superliga: Partizan - Čukarički, snimak 24.10., fudbal</title>
+    <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
+  </programme>
+  <programme start="20261226220000 +0100" stop="20261227000000 +0100" channel="Arena Sport 3.ba">
+    <title lang="bs">MozzartBet Superliga: Mačva - Vojvodina, snimak 22.11., fudbal</title>
     <desc lang="bs">Srpska Superliga je profesionalna liga za nogometne klubove u Srbiji. Na vrhu srpskog nogometnog sustava, to je glavno nogometno natjecanje u zemlji. Liga se sastoji od 16 klubova, koristeći sustav promocije i ispadanja u Prvu ligu Srbije, drugi stupanj nogometmog prvenstva Srbije.</desc>
   </programme>
   <channel id="Arena Sport 4.ba">
     <display-name lang="bs">Arena Sport 4</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/arena4.png"/>
   </channel>
-  <programme start="20261225000000 +0100" stop="20261225020000 +0100" channel="Arena Sport 4.ba">
-    <title lang="bs">HNL: Varaždin - Lokomotiva, snimak 19.12., fudbal</title>
-    <desc lang="bs">Hrvatska nogometna liga (HNL), službenog naziva SuperSport Hrvatska nogometna liga, hrvatska je nogometna liga najvišeg ranga. HNL trenutno uključuje 10 klubova.Tijekom sezone igra se 36 kola četverokružnim sustavom, svatko sa svakim četiri puta. Na kraju sezone posljednjeplasirana momčad ispada u Prvu nogometnu ligu (drugi rang), a u HNL ulazi prvak iz Prve nogometne lige. Prvak Hrvatske nogometne lige nastupa kao nositelj u 2. pretkolu UEFA Lige prvaka, drugoplasirani i trećeplasirani ulaze u 2. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu, a pobjednik Hrvatskoga nogometnog kupa ulazi u 3. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu.</desc>
-  </programme>
-  <programme start="20261225020000 +0100" stop="20261225040000 +0100" channel="Arena Sport 4.ba">
-    <title lang="bs">HNL: Rijeka - Slven Belupo, snimak 19.12., fudbal</title>
-    <desc lang="bs">Hrvatska nogometna liga (HNL), službenog naziva SuperSport Hrvatska nogometna liga, hrvatska je nogometna liga najvišeg ranga. HNL trenutno uključuje 10 klubova.Tijekom sezone igra se 36 kola četverokružnim sustavom, svatko sa svakim četiri puta. Na kraju sezone posljednjeplasirana momčad ispada u Prvu nogometnu ligu (drugi rang), a u HNL ulazi prvak iz Prve nogometne lige. Prvak Hrvatske nogometne lige nastupa kao nositelj u 2. pretkolu UEFA Lige prvaka, drugoplasirani i trećeplasirani ulaze u 2. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu, a pobjednik Hrvatskoga nogometnog kupa ulazi u 3. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu.</desc>
-  </programme>
-  <programme start="20261225040000 +0100" stop="20261225060000 +0100" channel="Arena Sport 4.ba">
+  <programme start="20261226000000 +0100" stop="20261226020000 +0100" channel="Arena Sport 4.ba">
     <title lang="bs">HNL: Dinamo - Hajduk, snimak 20.12., fudbal</title>
     <desc lang="bs">Hrvatska nogometna liga (HNL), službenog naziva SuperSport Hrvatska nogometna liga, hrvatska je nogometna liga najvišeg ranga. HNL trenutno uključuje 10 klubova.Tijekom sezone igra se 36 kola četverokružnim sustavom, svatko sa svakim četiri puta. Na kraju sezone posljednjeplasirana momčad ispada u Prvu nogometnu ligu (drugi rang), a u HNL ulazi prvak iz Prve nogometne lige. Prvak Hrvatske nogometne lige nastupa kao nositelj u 2. pretkolu UEFA Lige prvaka, drugoplasirani i trećeplasirani ulaze u 2. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu, a pobjednik Hrvatskoga nogometnog kupa ulazi u 3. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu.</desc>
   </programme>
-  <programme start="20261225060000 +0100" stop="20261225080000 +0100" channel="Arena Sport 4.ba">
+  <programme start="20261226020000 +0100" stop="20261226040000 +0100" channel="Arena Sport 4.ba">
     <title lang="bs">HNL: Istra 1961 - Osijek, snimak 18.12., fudbal</title>
     <desc lang="bs">Hrvatska nogometna liga (HNL), službenog naziva SuperSport Hrvatska nogometna liga, hrvatska je nogometna liga najvišeg ranga. HNL trenutno uključuje 10 klubova.Tijekom sezone igra se 36 kola četverokružnim sustavom, svatko sa svakim četiri puta. Na kraju sezone posljednjeplasirana momčad ispada u Prvu nogometnu ligu (drugi rang), a u HNL ulazi prvak iz Prve nogometne lige. Prvak Hrvatske nogometne lige nastupa kao nositelj u 2. pretkolu UEFA Lige prvaka, drugoplasirani i trećeplasirani ulaze u 2. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu, a pobjednik Hrvatskoga nogometnog kupa ulazi u 3. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu.</desc>
   </programme>
-  <programme start="20261225080000 +0100" stop="20261225100000 +0100" channel="Arena Sport 4.ba">
+  <programme start="20261226040000 +0100" stop="20261226060000 +0100" channel="Arena Sport 4.ba">
     <title lang="bs">HNL: Rudeš - Gorica, snimak 19.12., fudbal</title>
     <desc lang="bs">Hrvatska nogometna liga (HNL), službenog naziva SuperSport Hrvatska nogometna liga, hrvatska je nogometna liga najvišeg ranga. HNL trenutno uključuje 10 klubova.Tijekom sezone igra se 36 kola četverokružnim sustavom, svatko sa svakim četiri puta. Na kraju sezone posljednjeplasirana momčad ispada u Prvu nogometnu ligu (drugi rang), a u HNL ulazi prvak iz Prve nogometne lige. Prvak Hrvatske nogometne lige nastupa kao nositelj u 2. pretkolu UEFA Lige prvaka, drugoplasirani i trećeplasirani ulaze u 2. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu, a pobjednik Hrvatskoga nogometnog kupa ulazi u 3. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu.</desc>
   </programme>
-  <programme start="20261225100000 +0100" stop="20261225120000 +0100" channel="Arena Sport 4.ba">
+  <programme start="20261226060000 +0100" stop="20261226080000 +0100" channel="Arena Sport 4.ba">
     <title lang="bs">HNL: Varaždin - Lokomotiva, snimak 19.12., fudbal</title>
     <desc lang="bs">Hrvatska nogometna liga (HNL), službenog naziva SuperSport Hrvatska nogometna liga, hrvatska je nogometna liga najvišeg ranga. HNL trenutno uključuje 10 klubova.Tijekom sezone igra se 36 kola četverokružnim sustavom, svatko sa svakim četiri puta. Na kraju sezone posljednjeplasirana momčad ispada u Prvu nogometnu ligu (drugi rang), a u HNL ulazi prvak iz Prve nogometne lige. Prvak Hrvatske nogometne lige nastupa kao nositelj u 2. pretkolu UEFA Lige prvaka, drugoplasirani i trećeplasirani ulaze u 2. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu, a pobjednik Hrvatskoga nogometnog kupa ulazi u 3. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu.</desc>
   </programme>
-  <programme start="20261225120000 +0100" stop="20261225140000 +0100" channel="Arena Sport 4.ba">
+  <programme start="20261226080000 +0100" stop="20261226100000 +0100" channel="Arena Sport 4.ba">
     <title lang="bs">HNL: Rijeka - Slven Belupo, snimak 19.12., fudbal</title>
     <desc lang="bs">Hrvatska nogometna liga (HNL), službenog naziva SuperSport Hrvatska nogometna liga, hrvatska je nogometna liga najvišeg ranga. HNL trenutno uključuje 10 klubova.Tijekom sezone igra se 36 kola četverokružnim sustavom, svatko sa svakim četiri puta. Na kraju sezone posljednjeplasirana momčad ispada u Prvu nogometnu ligu (drugi rang), a u HNL ulazi prvak iz Prve nogometne lige. Prvak Hrvatske nogometne lige nastupa kao nositelj u 2. pretkolu UEFA Lige prvaka, drugoplasirani i trećeplasirani ulaze u 2. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu, a pobjednik Hrvatskoga nogometnog kupa ulazi u 3. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu.</desc>
   </programme>
-  <programme start="20261225140000 +0100" stop="20261225160000 +0100" channel="Arena Sport 4.ba">
+  <programme start="20261226100000 +0100" stop="20261226120000 +0100" channel="Arena Sport 4.ba">
     <title lang="bs">HNL: Dinamo - Hajduk, snimak 20.12., fudbal</title>
     <desc lang="bs">Hrvatska nogometna liga (HNL), službenog naziva SuperSport Hrvatska nogometna liga, hrvatska je nogometna liga najvišeg ranga. HNL trenutno uključuje 10 klubova.Tijekom sezone igra se 36 kola četverokružnim sustavom, svatko sa svakim četiri puta. Na kraju sezone posljednjeplasirana momčad ispada u Prvu nogometnu ligu (drugi rang), a u HNL ulazi prvak iz Prve nogometne lige. Prvak Hrvatske nogometne lige nastupa kao nositelj u 2. pretkolu UEFA Lige prvaka, drugoplasirani i trećeplasirani ulaze u 2. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu, a pobjednik Hrvatskoga nogometnog kupa ulazi u 3. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu.</desc>
   </programme>
-  <programme start="20261225160000 +0100" stop="20261225180000 +0100" channel="Arena Sport 4.ba">
+  <programme start="20261226120000 +0100" stop="20261226140000 +0100" channel="Arena Sport 4.ba">
     <title lang="bs">HNL: Istra 1961 - Osijek, snimak 18.12., fudbal</title>
     <desc lang="bs">Hrvatska nogometna liga (HNL), službenog naziva SuperSport Hrvatska nogometna liga, hrvatska je nogometna liga najvišeg ranga. HNL trenutno uključuje 10 klubova.Tijekom sezone igra se 36 kola četverokružnim sustavom, svatko sa svakim četiri puta. Na kraju sezone posljednjeplasirana momčad ispada u Prvu nogometnu ligu (drugi rang), a u HNL ulazi prvak iz Prve nogometne lige. Prvak Hrvatske nogometne lige nastupa kao nositelj u 2. pretkolu UEFA Lige prvaka, drugoplasirani i trećeplasirani ulaze u 2. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu, a pobjednik Hrvatskoga nogometnog kupa ulazi u 3. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu.</desc>
   </programme>
-  <programme start="20261225180000 +0100" stop="20261225200000 +0100" channel="Arena Sport 4.ba">
+  <programme start="20261226140000 +0100" stop="20261226160000 +0100" channel="Arena Sport 4.ba">
     <title lang="bs">HNL: Rudeš - Gorica, snimak 19.12., fudbal</title>
     <desc lang="bs">Hrvatska nogometna liga (HNL), službenog naziva SuperSport Hrvatska nogometna liga, hrvatska je nogometna liga najvišeg ranga. HNL trenutno uključuje 10 klubova.Tijekom sezone igra se 36 kola četverokružnim sustavom, svatko sa svakim četiri puta. Na kraju sezone posljednjeplasirana momčad ispada u Prvu nogometnu ligu (drugi rang), a u HNL ulazi prvak iz Prve nogometne lige. Prvak Hrvatske nogometne lige nastupa kao nositelj u 2. pretkolu UEFA Lige prvaka, drugoplasirani i trećeplasirani ulaze u 2. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu, a pobjednik Hrvatskoga nogometnog kupa ulazi u 3. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu.</desc>
   </programme>
-  <programme start="20261225200000 +0100" stop="20261225220000 +0100" channel="Arena Sport 4.ba">
-    <title lang="bs">HNL: Varaždin - Lokomotiva, snimak 19.12., fudbal</title>
-    <desc lang="bs">Hrvatska nogometna liga (HNL), službenog naziva SuperSport Hrvatska nogometna liga, hrvatska je nogometna liga najvišeg ranga. HNL trenutno uključuje 10 klubova.Tijekom sezone igra se 36 kola četverokružnim sustavom, svatko sa svakim četiri puta. Na kraju sezone posljednjeplasirana momčad ispada u Prvu nogometnu ligu (drugi rang), a u HNL ulazi prvak iz Prve nogometne lige. Prvak Hrvatske nogometne lige nastupa kao nositelj u 2. pretkolu UEFA Lige prvaka, drugoplasirani i trećeplasirani ulaze u 2. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu, a pobjednik Hrvatskoga nogometnog kupa ulazi u 3. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu.</desc>
+  <programme start="20261226160000 +0100" stop="20261226180000 +0100" channel="Arena Sport 4.ba">
+    <title lang="bs">TURSKA LIGA: Besiktas - Korfez, košarka</title>
+    <desc lang="bs">Turska košarkaška Superliga je najviši razred turskog košarkaškog natjecanja.Liga je osnovana 1966., tako što je zamijenila dotadašnje Tursko košarkaško prvenstvo između vodećih klubova iz Istanbula, Izmira i Ankare.</desc>
   </programme>
-  <programme start="20261225220000 +0100" stop="20261226000000 +0100" channel="Arena Sport 4.ba">
-    <title lang="bs">HNL: Rijeka - Slven Belupo, snimak 19.12., fudbal</title>
+  <programme start="20261226180000 +0100" stop="20261226183000 +0100" channel="Arena Sport 4.ba">
+    <title lang="bs">Worldies, Automoto, emisija</title>
+    <desc lang="bs">Od F1 do skakanja u vodu s litice i svega između, svaki od ovih 'top pet' videozapisa ističe neke od najnevjerojatnijih trenutaka, događaja i sportaša u svim akcijskim sportovima.</desc>
+  </programme>
+  <programme start="20261226183000 +0100" stop="20261226203000 +0100" channel="Arena Sport 4.ba">
+    <title lang="bs">TURSKA LIGA: Cayirova - Efes, košarka</title>
+    <desc lang="bs">Turska košarkaška Superliga je najviši razred turskog košarkaškog natjecanja.Liga je osnovana 1966., tako što je zamijenila dotadašnje Tursko košarkaško prvenstvo između vodećih klubova iz Istanbula, Izmira i Ankare.</desc>
+  </programme>
+  <programme start="20261226203000 +0100" stop="20261226210000 +0100" channel="Arena Sport 4.ba">
+    <title lang="bs">Worldies, Automoto, emisija</title>
+    <desc lang="bs">Od F1 do skakanja u vodu s litice i svega između, svaki od ovih 'top pet' videozapisa ističe neke od najnevjerojatnijih trenutaka, događaja i sportaša u svim akcijskim sportovima.</desc>
+  </programme>
+  <programme start="20261226210000 +0100" stop="20261226213000 +0100" channel="Arena Sport 4.ba">
+    <title lang="bs">Worldies, Automoto, emisija</title>
+    <desc lang="bs">Od F1 do skakanja u vodu s litice i svega između, svaki od ovih 'top pet' videozapisa ističe neke od najnevjerojatnijih trenutaka, događaja i sportaša u svim akcijskim sportovima.</desc>
+  </programme>
+  <programme start="20261226213000 +0100" stop="20261226220000 +0100" channel="Arena Sport 4.ba">
+    <title lang="bs">Worldies, Automoto, emisija</title>
+    <desc lang="bs">Od F1 do skakanja u vodu s litice i svega između, svaki od ovih 'top pet' videozapisa ističe neke od najnevjerojatnijih trenutaka, događaja i sportaša u svim akcijskim sportovima.</desc>
+  </programme>
+  <programme start="20261226220000 +0100" stop="20261227000000 +0100" channel="Arena Sport 4.ba">
+    <title lang="bs">HNL: Varaždin - Lokomotiva, snimak 19.12., fudbal</title>
     <desc lang="bs">Hrvatska nogometna liga (HNL), službenog naziva SuperSport Hrvatska nogometna liga, hrvatska je nogometna liga najvišeg ranga. HNL trenutno uključuje 10 klubova.Tijekom sezone igra se 36 kola četverokružnim sustavom, svatko sa svakim četiri puta. Na kraju sezone posljednjeplasirana momčad ispada u Prvu nogometnu ligu (drugi rang), a u HNL ulazi prvak iz Prve nogometne lige. Prvak Hrvatske nogometne lige nastupa kao nositelj u 2. pretkolu UEFA Lige prvaka, drugoplasirani i trećeplasirani ulaze u 2. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu, a pobjednik Hrvatskoga nogometnog kupa ulazi u 3. pretkolo kvalifikacija za UEFA Europsku konferencijsku ligu.</desc>
   </programme>
   <channel id="Arena Sport 5.ba">
     <display-name lang="bs">Arena Sport 5</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/arena5.png"/>
   </channel>
-  <programme start="20261225000000 +0100" stop="20261225020000 +0100" channel="Arena Sport 5.ba">
-    <title lang="bs">Francuska liga: Rennes - Monaco, snimak 12.12., fudbal</title>
-    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
-  </programme>
-  <programme start="20261225020000 +0100" stop="20261225040000 +0100" channel="Arena Sport 5.ba">
+  <programme start="20261226000000 +0100" stop="20261226020000 +0100" channel="Arena Sport 5.ba">
     <title lang="bs">Francuska liga: Le Havre - Le Mans, snimak 12.12., fudbal</title>
     <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
   </programme>
-  <programme start="20261225040000 +0100" stop="20261225060000 +0100" channel="Arena Sport 5.ba">
+  <programme start="20261226020000 +0100" stop="20261226040000 +0100" channel="Arena Sport 5.ba">
     <title lang="bs">Francuska liga: Auxerre - Toulouse, snimak 11.12., fudbal</title>
     <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
   </programme>
-  <programme start="20261225060000 +0100" stop="20261225080000 +0100" channel="Arena Sport 5.ba">
-    <title lang="bs">Francuska liga: Lyon - Marseille, snimak 13.12., fudbal</title>
-    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
-  </programme>
-  <programme start="20261225080000 +0100" stop="20261225100000 +0100" channel="Arena Sport 5.ba">
-    <title lang="bs">Francuska liga: Nice - Lens, snimak 12.12., fudbal</title>
-    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
-  </programme>
-  <programme start="20261225100000 +0100" stop="20261225120000 +0100" channel="Arena Sport 5.ba">
-    <title lang="bs">Francuska liga: Rennes - Monaco, snimak 12.12., fudbal</title>
-    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
-  </programme>
-  <programme start="20261225120000 +0100" stop="20261225140000 +0100" channel="Arena Sport 5.ba">
-    <title lang="bs">Francuska liga: Le Havre - Le Mans, snimak 12.12., fudbal</title>
-    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
-  </programme>
-  <programme start="20261225140000 +0100" stop="20261225160000 +0100" channel="Arena Sport 5.ba">
-    <title lang="bs">Francuska liga: Auxerre - Toulouse, snimak 11.12., fudbal</title>
-    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
-  </programme>
-  <programme start="20261225160000 +0100" stop="20261225180000 +0100" channel="Arena Sport 5.ba">
+  <programme start="20261226040000 +0100" stop="20261226060000 +0100" channel="Arena Sport 5.ba">
     <title lang="bs">Francuska liga: PSG - Paris, snimak 12.12., fudbal</title>
     <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
   </programme>
-  <programme start="20261225180000 +0100" stop="20261225200000 +0100" channel="Arena Sport 5.ba">
-    <title lang="bs">Francuska liga: Lyon - Marseille, snimak 13.12., fudbal</title>
-    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
-  </programme>
-  <programme start="20261225200000 +0100" stop="20261225220000 +0100" channel="Arena Sport 5.ba">
+  <programme start="20261226060000 +0100" stop="20261226080000 +0100" channel="Arena Sport 5.ba">
     <title lang="bs">Francuska liga: Nice - Lens, snimak 12.12., fudbal</title>
     <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
   </programme>
-  <programme start="20261225220000 +0100" stop="20261226000000 +0100" channel="Arena Sport 5.ba">
+  <programme start="20261226080000 +0100" stop="20261226100000 +0100" channel="Arena Sport 5.ba">
     <title lang="bs">Francuska liga: Rennes - Monaco, snimak 12.12., fudbal</title>
+    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
+  </programme>
+  <programme start="20261226100000 +0100" stop="20261226120000 +0100" channel="Arena Sport 5.ba">
+    <title lang="bs">Francuska liga: Le Havre - Le Mans, snimak 12.12., fudbal</title>
+    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
+  </programme>
+  <programme start="20261226120000 +0100" stop="20261226140000 +0100" channel="Arena Sport 5.ba">
+    <title lang="bs">Francuska liga: Auxerre - Toulouse, snimak 11.12., fudbal</title>
+    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
+  </programme>
+  <programme start="20261226140000 +0100" stop="20261226160000 +0100" channel="Arena Sport 5.ba">
+    <title lang="bs">Francuska liga: PSG - Paris, snimak 12.12., fudbal</title>
+    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
+  </programme>
+  <programme start="20261226160000 +0100" stop="20261226180000 +0100" channel="Arena Sport 5.ba">
+    <title lang="bs">Francuska liga: Lyon - Marseille, snimak 13.12., fudbal</title>
+    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
+  </programme>
+  <programme start="20261226180000 +0100" stop="20261226200000 +0100" channel="Arena Sport 5.ba">
+    <title lang="bs">Francuska liga: Nice - Lens, snimak 12.12., fudbal</title>
+    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
+  </programme>
+  <programme start="20261226200000 +0100" stop="20261226220000 +0100" channel="Arena Sport 5.ba">
+    <title lang="bs">Francuska liga: Rennes - Monaco, snimak 12.12., fudbal</title>
+    <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
+  </programme>
+  <programme start="20261226220000 +0100" stop="20261227000000 +0100" channel="Arena Sport 5.ba">
+    <title lang="bs">Francuska liga: Le Havre - Le Mans, snimak 12.12., fudbal</title>
     <desc lang="bs">Ligue 1 je najviši rang profesionalnog nogometa u Francuskoj i najviša divizija francuskog sistema nogometnih liga. Osnovana je 1932. godine, a organizuje je Ligue de Football Professionnel. U njoj se takmiči 18 klubova, uz sistem napredovanja iz Ligue 2 i ispadanja u nju. Sezona obično traje od augusta do maja, a ekipe se bore za naslov prvaka Francuske i plasman u evropska takmičenja. Ligue 1 je jedna od vodećih domaćih liga u Evropi i u njoj nastupaju klubovi poput Paris Saint-Germaina, Marseillea, Lyona i Monaca.</desc>
   </programme>
   <channel id="Arena Sport 6.ba">
     <display-name lang="bs">Arena Sport 6</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/arena6.png"/>
   </channel>
-  <programme start="20261225000000 +0100" stop="20261225030000 +0100" channel="Arena Sport 6.ba">
+  <programme start="20261226000000 +0100" stop="20261226030000 +0100" channel="Arena Sport 6.ba">
     <title lang="bs">Finale G3: MLB, Tampa Bay Rays - Milwaukee Brewers, bejzbol</title>
     <desc lang="bs">Major League Baseball (MLB) predstavlja najviši rang profesionalnog bejzbola u Sjedinjenim Američkim Državama i Kanadi, a čini ga 30 klubova ravnomjerno raspoređenih između Američke i Nacionalne lige, od kojih je svaka podijeljena u tri regionalne divizije. Historija ovog takmičenja seže do osnivanja Nacionalne lige 1876. i nastanka Američke lige 1901. godine. Regularni dio sezone obuhvata 162 utakmice u kojima se timovi bore za titule prvaka divizija i plasman u doigravanje. U doigravanje se plasira dvanaest timova, koji prolaze kroz rundu za dodatna mjesta, divizijske serije i serije za prvaka lige, nakon čega se prvaci Američke i Nacionalne lige sastaju u Svjetskoj seriji, koja se igra na četiri pobjede i odlučuje o ukupnom prvaku MLB-a.</desc>
   </programme>
-  <programme start="20261225030000 +0100" stop="20261225060000 +0100" channel="Arena Sport 6.ba">
+  <programme start="20261226030000 +0100" stop="20261226060000 +0100" channel="Arena Sport 6.ba">
     <title lang="bs">Finale G4: MLB, Tampa Bay Rays - Milwaukee Brewers, bejzbol</title>
     <desc lang="bs">Major League Baseball (MLB) predstavlja najviši rang profesionalnog bejzbola u Sjedinjenim Američkim Državama i Kanadi, a čini ga 30 klubova ravnomjerno raspoređenih između Američke i Nacionalne lige, od kojih je svaka podijeljena u tri regionalne divizije. Historija ovog takmičenja seže do osnivanja Nacionalne lige 1876. i nastanka Američke lige 1901. godine. Regularni dio sezone obuhvata 162 utakmice u kojima se timovi bore za titule prvaka divizija i plasman u doigravanje. U doigravanje se plasira dvanaest timova, koji prolaze kroz rundu za dodatna mjesta, divizijske serije i serije za prvaka lige, nakon čega se prvaci Američke i Nacionalne lige sastaju u Svjetskoj seriji, koja se igra na četiri pobjede i odlučuje o ukupnom prvaku MLB-a.</desc>
   </programme>
-  <programme start="20261225060000 +0100" stop="20261225090000 +0100" channel="Arena Sport 6.ba">
-    <title lang="bs">NFL: Kansas City Chiefs - New England Patriots, snimak 21.12., američki fudbal</title>
+  <programme start="20261226060000 +0100" stop="20261226090000 +0100" channel="Arena Sport 6.ba">
+    <title lang="bs">NFL: Minnesota - Detroit, snimak 20.12., američki fudbal</title>
     <desc lang="bs">NFL je vodeća profesionalna liga američkog fudbala u Sjedinjenim Američkim Državama. Osnovana je 1920. godine i okuplja 32 franšize podijeljene u dvije konferencije, AFC i NFC, od kojih svaka ima četiri divizije. Svaki tim igra 17 utakmica u regularnoj sezoni, a sedam timova iz svake konferencije plasira se u doigravanje po sistemu ispadanja. Takmičenje kulminira Super Bowlom, u kojem se prvaci konferencija bore za prestižni trofej Vincea Lombardija.</desc>
   </programme>
-  <programme start="20261225090000 +0100" stop="20261225120000 +0100" channel="Arena Sport 6.ba">
+  <programme start="20261226090000 +0100" stop="20261226120000 +0100" channel="Arena Sport 6.ba">
     <title lang="bs">NFL: Philadelphia - Houston, snimak 24.12., američki fudbal</title>
     <desc lang="bs">NFL je vodeća profesionalna liga američkog fudbala u Sjedinjenim Američkim Državama. Osnovana je 1920. godine i okuplja 32 franšize podijeljene u dvije konferencije, AFC i NFC, od kojih svaka ima četiri divizije. Svaki tim igra 17 utakmica u regularnoj sezoni, a sedam timova iz svake konferencije plasira se u doigravanje po sistemu ispadanja. Takmičenje kulminira Super Bowlom, u kojem se prvaci konferencija bore za prestižni trofej Vincea Lombardija.</desc>
   </programme>
-  <programme start="20261225120000 +0100" stop="20261225140000 +0100" channel="Arena Sport 6.ba">
-    <title lang="bs">NBA: Oklahoma City - Detroit, snimak 22.12., košarka</title>
+  <programme start="20261226120000 +0100" stop="20261226140000 +0100" channel="Arena Sport 6.ba">
+    <title lang="bs">NBA: New York - San Antonio, snimak 25.12., košarka</title>
     <desc lang="bs">NBA je najistaknutija muška profesionalna košarkaška liga u Sjevernoj Americi, a ujedno se smatra glavnom muškom profesionalnom ligom u cijelom svijetu.</desc>
   </programme>
-  <programme start="20261225140000 +0100" stop="20261225160000 +0100" channel="Arena Sport 6.ba">
-    <title lang="bs">NBA: Cleveland - New York, snimak 21.12., košarka</title>
+  <programme start="20261226140000 +0100" stop="20261226160000 +0100" channel="Arena Sport 6.ba">
+    <title lang="bs">NBA: LA Lakers - Philadelphia, snimak 25.12., košarka</title>
     <desc lang="bs">NBA je najistaknutija muška profesionalna košarkaška liga u Sjevernoj Americi, a ujedno se smatra glavnom muškom profesionalnom ligom u cijelom svijetu.</desc>
   </programme>
-  <programme start="20261225160000 +0100" stop="20261225180000 +0100" channel="Arena Sport 6.ba">
-    <title lang="bs">NBA: Toronto - Houston, snimak 20.12., košarka</title>
+  <programme start="20261226160000 +0100" stop="20261226180000 +0100" channel="Arena Sport 6.ba">
+    <title lang="bs">NBA: Boston - Miami, snimak 25.12., košarka</title>
     <desc lang="bs">NBA je najistaknutija muška profesionalna košarkaška liga u Sjevernoj Americi, a ujedno se smatra glavnom muškom profesionalnom ligom u cijelom svijetu.</desc>
   </programme>
-  <programme start="20261225180000 +0100" stop="20261225210000 +0100" channel="Arena Sport 6.ba">
-    <title lang="bs">NFL: Philadelphia - Houston, snimak 24.12., američki fudbal</title>
-    <desc lang="bs">NFL je vodeća profesionalna liga američkog fudbala u Sjedinjenim Američkim Državama. Osnovana je 1920. godine i okuplja 32 franšize podijeljene u dvije konferencije, AFC i NFC, od kojih svaka ima četiri divizije. Svaki tim igra 17 utakmica u regularnoj sezoni, a sedam timova iz svake konferencije plasira se u doigravanje po sistemu ispadanja. Takmičenje kulminira Super Bowlom, u kojem se prvaci konferencija bore za prestižni trofej Vincea Lombardija.</desc>
+  <programme start="20261226180000 +0100" stop="20261226200000 +0100" channel="Arena Sport 6.ba">
+    <title lang="bs">NBA: Minnesota - Oklahoma City, snimak 25.12., košarka</title>
+    <desc lang="bs">NBA je najistaknutija muška profesionalna košarkaška liga u Sjevernoj Americi, a ujedno se smatra glavnom muškom profesionalnom ligom u cijelom svijetu.</desc>
   </programme>
-  <programme start="20261225210000 +0100" stop="20261225213000 +0100" channel="Arena Sport 6.ba">
+  <programme start="20261226200000 +0100" stop="20261226220000 +0100" channel="Arena Sport 6.ba">
+    <title lang="bs">NBA: Golden State - Denver, snimak 25.12., košarka</title>
+    <desc lang="bs">NBA je najistaknutija muška profesionalna košarkaška liga u Sjevernoj Americi, a ujedno se smatra glavnom muškom profesionalnom ligom u cijelom svijetu.</desc>
+  </programme>
+  <programme start="20261226220000 +0100" stop="20261226223000 +0100" channel="Arena Sport 6.ba">
     <title lang="bs">Sportska rivalstva</title>
     <desc lang="bs">Sporting Rivalries vas vodi kroz neka od najvećih rivalstava u povijesti sporta.</desc>
   </programme>
-  <programme start="20261225213000 +0100" stop="20261225220000 +0100" channel="Arena Sport 6.ba">
+  <programme start="20261226223000 +0100" stop="20261226230000 +0100" channel="Arena Sport 6.ba">
     <title lang="bs">Sportska rivalstva</title>
     <desc lang="bs">Sporting Rivalries vas vodi kroz neka od najvećih rivalstava u povijesti sporta.</desc>
   </programme>
-  <programme start="20261225220000 +0100" stop="20261225223000 +0100" channel="Arena Sport 6.ba">
+  <programme start="20261226230000 +0100" stop="20261226233000 +0100" channel="Arena Sport 6.ba">
     <title lang="bs">Sportska rivalstva</title>
     <desc lang="bs">Sporting Rivalries vas vodi kroz neka od najvećih rivalstava u povijesti sporta.</desc>
   </programme>
-  <programme start="20261225223000 +0100" stop="20261225230000 +0100" channel="Arena Sport 6.ba">
-    <title lang="bs">Sportska rivalstva</title>
-    <desc lang="bs">Sporting Rivalries vas vodi kroz neka od najvećih rivalstava u povijesti sporta.</desc>
-  </programme>
-  <programme start="20261225230000 +0100" stop="20261225233000 +0100" channel="Arena Sport 6.ba">
-    <title lang="bs">Sportska rivalstva</title>
-    <desc lang="bs">Sporting Rivalries vas vodi kroz neka od najvećih rivalstava u povijesti sporta.</desc>
-  </programme>
-  <programme start="20261225233000 +0100" stop="20261226000000 +0100" channel="Arena Sport 6.ba">
+  <programme start="20261226233000 +0100" stop="20261227000000 +0100" channel="Arena Sport 6.ba">
     <title lang="bs">Sportska rivalstva</title>
     <desc lang="bs">Sporting Rivalries vas vodi kroz neka od najvećih rivalstava u povijesti sporta.</desc>
   </programme>
@@ -936,47 +984,43 @@
     <display-name lang="bs">Arena Sport 1x2</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/arena_1x2.png"/>
   </channel>
-  <programme start="20261225010000 +0100" stop="20261225030000 +0100" channel="Arena Sport 1x2.ba">
+  <programme start="20261226010000 +0100" stop="20261226030000 +0100" channel="Arena Sport 1x2.ba">
     <title lang="bs">Arena 1x2</title>
     <desc lang="bs">Arena 1x2.</desc>
   </programme>
-  <programme start="20261225030000 +0100" stop="20261225050000 +0100" channel="Arena Sport 1x2.ba">
+  <programme start="20261226030000 +0100" stop="20261226050000 +0100" channel="Arena Sport 1x2.ba">
     <title lang="bs">Arena 1x2</title>
     <desc lang="bs">Arena 1x2.</desc>
   </programme>
-  <programme start="20261225050000 +0100" stop="20261225070000 +0100" channel="Arena Sport 1x2.ba">
+  <programme start="20261226050000 +0100" stop="20261226070000 +0100" channel="Arena Sport 1x2.ba">
     <title lang="bs">Arena 1x2</title>
     <desc lang="bs">Arena 1x2.</desc>
   </programme>
-  <programme start="20261225070000 +0100" stop="20261225090000 +0100" channel="Arena Sport 1x2.ba">
+  <programme start="20261226070000 +0100" stop="20261226090000 +0100" channel="Arena Sport 1x2.ba">
     <title lang="bs">Arena 1x2</title>
     <desc lang="bs">Arena 1x2.</desc>
   </programme>
-  <programme start="20261225090000 +0100" stop="20261225110000 +0100" channel="Arena Sport 1x2.ba">
+  <programme start="20261226090000 +0100" stop="20261226110000 +0100" channel="Arena Sport 1x2.ba">
     <title lang="bs">Arena 1x2</title>
     <desc lang="bs">Arena 1x2.</desc>
   </programme>
-  <programme start="20261225110000 +0100" stop="20261225130000 +0100" channel="Arena Sport 1x2.ba">
+  <programme start="20261226110000 +0100" stop="20261226160000 +0100" channel="Arena Sport 1x2.ba">
+    <title lang="bs">NBA: GOLDEN STATE - DENVER, košarka</title>
+    <desc lang="bs">NBA je najistaknutija muška profesionalna košarkaška liga u Sjevernoj Americi, a ujedno se smatra glavnom muškom profesionalnom ligom u cijelom svijetu.</desc>
+  </programme>
+  <programme start="20261226160000 +0100" stop="20261226180000 +0100" channel="Arena Sport 1x2.ba">
+    <title lang="bs">ENGLESKA LIGA: Multiprenos, fudbal</title>
+    <desc lang="bs">Premijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
+  </programme>
+  <programme start="20261226180000 +0100" stop="20261226190000 +0100" channel="Arena Sport 1x2.ba">
     <title lang="bs">Arena 1x2</title>
     <desc lang="bs">Arena 1x2.</desc>
   </programme>
-  <programme start="20261225130000 +0100" stop="20261225150000 +0100" channel="Arena Sport 1x2.ba">
+  <programme start="20261226190000 +0100" stop="20261226210000 +0100" channel="Arena Sport 1x2.ba">
     <title lang="bs">Arena 1x2</title>
     <desc lang="bs">Arena 1x2.</desc>
   </programme>
-  <programme start="20261225150000 +0100" stop="20261225170000 +0100" channel="Arena Sport 1x2.ba">
-    <title lang="bs">Arena 1x2</title>
-    <desc lang="bs">Arena 1x2.</desc>
-  </programme>
-  <programme start="20261225170000 +0100" stop="20261225190000 +0100" channel="Arena Sport 1x2.ba">
-    <title lang="bs">Arena 1x2</title>
-    <desc lang="bs">Arena 1x2.</desc>
-  </programme>
-  <programme start="20261225190000 +0100" stop="20261225210000 +0100" channel="Arena Sport 1x2.ba">
-    <title lang="bs">Arena 1x2</title>
-    <desc lang="bs">Arena 1x2.</desc>
-  </programme>
-  <programme start="20261225210000 +0100" stop="20261225230000 +0100" channel="Arena Sport 1x2.ba">
+  <programme start="20261226210000 +0100" stop="20261226230000 +0100" channel="Arena Sport 1x2.ba">
     <title lang="bs">Arena 1x2</title>
     <desc lang="bs">Arena 1x2.</desc>
   </programme>
@@ -984,329 +1028,276 @@
     <display-name lang="bs">Premier League</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/premier_league.png"/>
   </channel>
-  <programme start="20261225000000 +0100" stop="20261225003000 +0100" channel="Premier League.ba">
-    <title lang="bs">Fantasy Show, Thu 24 Dec</title>
-    <desc lang="bs">Odabir vaše Fantasy momčadi nikada nije lagan, ali ove sezone Fantasy Show je tu da vam pomogne u tim važnim odlukama.</desc>
-  </programme>
-  <programme start="20261225003000 +0100" stop="20261225010000 +0100" channel="Premier League.ba">
-    <title lang="bs">Netbusters, MW16</title>
-    <desc lang="bs">Ako ne možete ili nemate vremena da gledate kompletne utakmice, ovo je magazin za vas. Svi golovi Premijer lige "sažvakani" u jednu emisiju, uz dodatak zanimljive statistike.</desc>
-  </programme>
-  <programme start="20261225010000 +0100" stop="20261225020000 +0100" channel="Premier League.ba">
-    <title lang="bs">Goals of the Season, 2025/2026 (Haaland)</title>
-    <desc lang="bs">Ponovno doživite najbolje golove iz sezone u Premier ligi. Osvrćemo se na različite situacije kako bismo prikazali niz čudesnih golova. Biramo samo najbolje!</desc>
-  </programme>
-  <programme start="20261225020000 +0100" stop="20261225023000 +0100" channel="Premier League.ba">
+  <programme start="20261226000000 +0100" stop="20261226003000 +0100" channel="Premier League.ba">
     <title lang="bs">Veliki intervju Premier lige, Jurriën Timber</title>
     <desc lang="bs">Jurrien Timber govori o tome kako je odrastao navijajući za Arsenal, o Arsenalovoj pobjedi nad Real Madridom u Ligi prvaka i o tome zašto Topnike čeka svijetla budućnost.</desc>
   </programme>
-  <programme start="20261225023000 +0100" stop="20261225030000 +0100" channel="Premier League.ba">
-    <title lang="bs">Priče iz Premier lige</title>
-    <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
-  </programme>
-  <programme start="20261225030000 +0100" stop="20261225040000 +0100" channel="Premier League.ba">
-    <title lang="bs">Fanzone, Thu 24 Dec</title>
-    <desc lang="bs">Što je nogomet bez navijača? Fanzone navijačima iz cijelog svijeta pruža jedinstvenu priliku da podijele svoju strast, izraze svoje mišljenje i razgovaraju o svim temama vezanim uz Premier ligu jedni s drugima i posebnim gostima u studiju.</desc>
-  </programme>
-  <programme start="20261225040000 +0100" stop="20261225050000 +0100" channel="Premier League.ba">
-    <title lang="bs">The Art of..., Goalscoring with Alan Shearer</title>
-    <desc lang="bs">Neki od najboljih igrača Premier lige objašnjavaju tehnike i mentalitet koji su ih odveli do vrha.</desc>
-  </programme>
-  <programme start="20261225050000 +0100" stop="20261225053000 +0100" channel="Premier League.ba">
-    <title lang="bs">Fantasy Show, Thu 24 Dec</title>
-    <desc lang="bs">Odabir vaše Fantasy momčadi nikada nije lagan, ali ove sezone Fantasy Show je tu da vam pomogne u tim važnim odlukama.</desc>
-  </programme>
-  <programme start="20261225053000 +0100" stop="20261225060000 +0100" channel="Premier League.ba">
-    <title lang="bs">Preview, Thu 24 Dec</title>
-    <desc lang="bs">Za sveobuhvatan pregled nadolazećih vikend akcija, Premier League Preview pokriva sve aspekte. Dobijte detaljan uvid i članke o pričama koje stoje iza naslova.</desc>
-  </programme>
-  <programme start="20261225060000 +0100" stop="20261225070000 +0100" channel="Premier League.ba">
-    <title lang="bs">Welcome to the Weekend, Thu 24 Dec</title>
-    <desc lang="bs">Lagan, inkluzivan i zabavan, Welcome to the Weekend fokusira se ne samo na nogomet, već i na teme o životnom stilu koje vole nogometaši i navijači.</desc>
-  </programme>
-  <programme start="20261225070000 +0100" stop="20261225073000 +0100" channel="Premier League.ba">
-    <title lang="bs">Veliki intervju Premier lige, Jurriën Timber</title>
-    <desc lang="bs">Jurrien Timber govori o tome kako je odrastao navijajući za Arsenal, o Arsenalovoj pobjedi nad Real Madridom u Ligi prvaka i o tome zašto Topnike čeka svijetla budućnost.</desc>
-  </programme>
-  <programme start="20261225073000 +0100" stop="20261225083000 +0100" channel="Premier League.ba">
+  <programme start="20261226003000 +0100" stop="20261226013000 +0100" channel="Premier League.ba">
     <title lang="bs">Team Talks, Thu 24 Dec</title>
     <desc lang="bs">Jules Breach domaćin je sveobuhvatne pripreme za ključne utakmice vikenda, a u studiju joj se pridružuju dva stručnjaka. Puna uvida, mišljenja te najnovijih intervjua i sadržaja konferencije za tisak, za svakog obožavatelja Premier lige, emisija koja se ne smije propustiti.</desc>
   </programme>
-  <programme start="20261225083000 +0100" stop="20261225090000 +0100" channel="Premier League.ba">
-    <title lang="bs">Priče iz Premier lige</title>
-    <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
-  </programme>
-  <programme start="20261225090000 +0100" stop="20261225093000 +0100" channel="Premier League.ba">
-    <title lang="bs">Preview, Thu 24 Dec</title>
-    <desc lang="bs">Za sveobuhvatan pregled nadolazećih vikend akcija, Premier League Preview pokriva sve aspekte. Dobijte detaljan uvid i članke o pričama koje stoje iza naslova.</desc>
-  </programme>
-  <programme start="20261225093000 +0100" stop="20261225103000 +0100" channel="Premier League.ba">
-    <title lang="bs">Review of the Season, 2025/2026 (ARS)</title>
-    <desc lang="bs">Pregled najboljih trenutaka, nezaboravnih golova i najboljih utakmica proteklih sezona.</desc>
-  </programme>
-  <programme start="20261225103000 +0100" stop="20261225113000 +0100" channel="Premier League.ba">
-    <title lang="bs">Goals of the Season, 2025/2026 (Haaland)</title>
-    <desc lang="bs">Ponovno doživite najbolje golove iz sezone u Premier ligi. Osvrćemo se na različite situacije kako bismo prikazali niz čudesnih golova. Biramo samo najbolje!</desc>
-  </programme>
-  <programme start="20261225113000 +0100" stop="20261225120000 +0100" channel="Premier League.ba">
+  <programme start="20261226013000 +0100" stop="20261226020000 +0100" channel="Premier League.ba">
     <title lang="bs">Fantasy Show, Thu 24 Dec</title>
     <desc lang="bs">Odabir vaše Fantasy momčadi nikada nije lagan, ali ove sezone Fantasy Show je tu da vam pomogne u tim važnim odlukama.</desc>
   </programme>
-  <programme start="20261225120000 +0100" stop="20261225130000 +0100" channel="Premier League.ba">
-    <title lang="bs">The Catch-Up Show</title>
-    <desc lang="bs">Propustili ste dio akcije tijekom utakmica posljednjeg kola Premier lige? Catch-Up Show pokriva sve što trebate znati i vidjeti.</desc>
+  <programme start="20261226020000 +0100" stop="20261226030000 +0100" channel="Premier League.ba">
+    <title lang="bs">Fanzone, Thu 24 Dec</title>
+    <desc lang="bs">Što je nogomet bez navijača? Fanzone navijačima iz cijelog svijeta pruža jedinstvenu priliku da podijele svoju strast, izraze svoje mišljenje i razgovaraju o svim temama vezanim uz Premier ligu jedni s drugima i posebnim gostima u studiju.</desc>
   </programme>
-  <programme start="20261225130000 +0100" stop="20261225140000 +0100" channel="Premier League.ba">
+  <programme start="20261226030000 +0100" stop="20261226033000 +0100" channel="Premier League.ba">
+    <title lang="bs">Preview, Thu 24 Dec</title>
+    <desc lang="bs">Za sveobuhvatan pregled nadolazećih vikend akcija, Premier League Preview pokriva sve aspekte. Dobijte detaljan uvid i članke o pričama koje stoje iza naslova.</desc>
+  </programme>
+  <programme start="20261226033000 +0100" stop="20261226043000 +0100" channel="Premier League.ba">
     <title lang="bs">Welcome to the Weekend, Thu 24 Dec</title>
     <desc lang="bs">Lagan, inkluzivan i zabavan, Welcome to the Weekend fokusira se ne samo na nogomet, već i na teme o životnom stilu koje vole nogometaši i navijači.</desc>
   </programme>
-  <programme start="20261225140000 +0100" stop="20261225143000 +0100" channel="Premier League.ba">
+  <programme start="20261226043000 +0100" stop="20261226050000 +0100" channel="Premier League.ba">
     <title lang="bs">Priče iz Premier lige, Kuća slavnih</title>
     <desc lang="bs">Izlazimo na crveni tepih povodom posebne večeri posvećene Kući slavnih Premier lige, na kojoj se predstavljaju dva nova člana i dočekuju u jednom od najekskluzivnijih fudbalskih klubova. Upoznajemo ih i saznajemo šta im znači to što su njihove izvanredne karijere dobile priznanje uz neka od najvećih imena u historiji Premier lige.</desc>
   </programme>
-  <programme start="20261225143000 +0100" stop="20261225153000 +0100" channel="Premier League.ba">
-    <title lang="bs">The Art of..., Goalscoring with Alan Shearer</title>
-    <desc lang="bs">Neki od najboljih igrača Premier lige objašnjavaju tehnike i mentalitet koji su ih odveli do vrha.</desc>
-  </programme>
-  <programme start="20261225153000 +0100" stop="20261225160000 +0100" channel="Premier League.ba">
-    <title lang="bs">Veliki intervju Premier lige, Jurriën Timber</title>
-    <desc lang="bs">Jurrien Timber govori o tome kako je odrastao navijajući za Arsenal, o Arsenalovoj pobjedi nad Real Madridom u Ligi prvaka i o tome zašto Topnike čeka svijetla budućnost.</desc>
-  </programme>
-  <programme start="20261225160000 +0100" stop="20261225163000 +0100" channel="Premier League.ba">
-    <title lang="bs">Fantasy Show, Thu 24 Dec</title>
-    <desc lang="bs">Odabir vaše Fantasy momčadi nikada nije lagan, ali ove sezone Fantasy Show je tu da vam pomogne u tim važnim odlukama.</desc>
-  </programme>
-  <programme start="20261225163000 +0100" stop="20261225173000 +0100" channel="Premier League.ba">
-    <title lang="bs">Fanzone, Thu 24 Dec</title>
-    <desc lang="bs">Što je nogomet bez navijača? Fanzone navijačima iz cijelog svijeta pruža jedinstvenu priliku da podijele svoju strast, izraze svoje mišljenje i razgovaraju o svim temama vezanim uz Premier ligu jedni s drugima i posebnim gostima u studiju.</desc>
-  </programme>
-  <programme start="20261225173000 +0100" stop="20261225180000 +0100" channel="Premier League.ba">
-    <title lang="bs">Preview, Thu 24 Dec</title>
-    <desc lang="bs">Za sveobuhvatan pregled nadolazećih vikend akcija, Premier League Preview pokriva sve aspekte. Dobijte detaljan uvid i članke o pričama koje stoje iza naslova.</desc>
-  </programme>
-  <programme start="20261225180000 +0100" stop="20261225190000 +0100" channel="Premier League.ba">
-    <title lang="bs">Welcome to the Weekend, Thu 24 Dec</title>
-    <desc lang="bs">Lagan, inkluzivan i zabavan, Welcome to the Weekend fokusira se ne samo na nogomet, već i na teme o životnom stilu koje vole nogometaši i navijači.</desc>
-  </programme>
-  <programme start="20261225190000 +0100" stop="20261225200000 +0100" channel="Premier League.ba">
+  <programme start="20261226050000 +0100" stop="20261226060000 +0100" channel="Premier League.ba">
     <title lang="bs">Team Talks, Thu 24 Dec</title>
     <desc lang="bs">Jules Breach domaćin je sveobuhvatne pripreme za ključne utakmice vikenda, a u studiju joj se pridružuju dva stručnjaka. Puna uvida, mišljenja te najnovijih intervjua i sadržaja konferencije za tisak, za svakog obožavatelja Premier lige, emisija koja se ne smije propustiti.</desc>
   </programme>
-  <programme start="20261225200000 +0100" stop="20261225203000 +0100" channel="Premier League.ba">
-    <title lang="bs">Fantasy Show, Thu 24 Dec</title>
-    <desc lang="bs">Odabir vaše Fantasy momčadi nikada nije lagan, ali ove sezone Fantasy Show je tu da vam pomogne u tim važnim odlukama.</desc>
-  </programme>
-  <programme start="20261225203000 +0100" stop="20261225210000 +0100" channel="Premier League.ba">
+  <programme start="20261226060000 +0100" stop="20261226063000 +0100" channel="Premier League.ba">
     <title lang="bs">Veliki intervju Premier lige, Jurriën Timber</title>
     <desc lang="bs">Jurrien Timber govori o tome kako je odrastao navijajući za Arsenal, o Arsenalovoj pobjedi nad Real Madridom u Ligi prvaka i o tome zašto Topnike čeka svijetla budućnost.</desc>
   </programme>
-  <programme start="20261225210000 +0100" stop="20261225220000 +0100" channel="Premier League.ba">
+  <programme start="20261226063000 +0100" stop="20261226070000 +0100" channel="Premier League.ba">
+    <title lang="bs">Fantasy Show, Thu 24 Dec</title>
+    <desc lang="bs">Odabir vaše Fantasy momčadi nikada nije lagan, ali ove sezone Fantasy Show je tu da vam pomogne u tim važnim odlukama.</desc>
+  </programme>
+  <programme start="20261226070000 +0100" stop="20261226073000 +0100" channel="Premier League.ba">
+    <title lang="bs">Priče iz Premier lige</title>
+    <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
+  </programme>
+  <programme start="20261226073000 +0100" stop="20261226083000 +0100" channel="Premier League.ba">
     <title lang="bs">Fanzone, Thu 24 Dec</title>
     <desc lang="bs">Što je nogomet bez navijača? Fanzone navijačima iz cijelog svijeta pruža jedinstvenu priliku da podijele svoju strast, izraze svoje mišljenje i razgovaraju o svim temama vezanim uz Premier ligu jedni s drugima i posebnim gostima u studiju.</desc>
   </programme>
-  <programme start="20261225220000 +0100" stop="20261225223000 +0100" channel="Premier League.ba">
+  <programme start="20261226083000 +0100" stop="20261226090000 +0100" channel="Premier League.ba">
     <title lang="bs">Preview, Thu 24 Dec</title>
     <desc lang="bs">Za sveobuhvatan pregled nadolazećih vikend akcija, Premier League Preview pokriva sve aspekte. Dobijte detaljan uvid i članke o pričama koje stoje iza naslova.</desc>
   </programme>
-  <programme start="20261225223000 +0100" stop="20261225233000 +0100" channel="Premier League.ba">
+  <programme start="20261226090000 +0100" stop="20261226100000 +0100" channel="Premier League.ba">
+    <title lang="bs">Team Talks, Thu 24 Dec</title>
+    <desc lang="bs">Jules Breach domaćin je sveobuhvatne pripreme za ključne utakmice vikenda, a u studiju joj se pridružuju dva stručnjaka. Puna uvida, mišljenja te najnovijih intervjua i sadržaja konferencije za tisak, za svakog obožavatelja Premier lige, emisija koja se ne smije propustiti.</desc>
+  </programme>
+  <programme start="20261226100000 +0100" stop="20261226103000 +0100" channel="Premier League.ba">
+    <title lang="bs">Veliki intervju Premier lige, Jurriën Timber</title>
+    <desc lang="bs">Jurrien Timber govori o tome kako je odrastao navijajući za Arsenal, o Arsenalovoj pobjedi nad Real Madridom u Ligi prvaka i o tome zašto Topnike čeka svijetla budućnost.</desc>
+  </programme>
+  <programme start="20261226103000 +0100" stop="20261226113000 +0100" channel="Premier League.ba">
     <title lang="bs">Welcome to the Weekend, Thu 24 Dec</title>
     <desc lang="bs">Lagan, inkluzivan i zabavan, Welcome to the Weekend fokusira se ne samo na nogomet, već i na teme o životnom stilu koje vole nogometaši i navijači.</desc>
   </programme>
-  <programme start="20261225233000 +0100" stop="20261226000000 +0100" channel="Premier League.ba">
-    <title lang="bs">Priče iz Premier lige</title>
-    <desc lang="bs">Prikazujući ličnosti koje su oblikovale eru Premier lige, svaka će se epizoda usredotočiti na priče koje zaokupljaju obožavatelje i odjekuju među međunarodnom publikom.</desc>
+  <programme start="20261226113000 +0100" stop="20261226120000 +0100" channel="Premier League.ba">
+    <title lang="bs">Fantasy Show, Thu 24 Dec</title>
+    <desc lang="bs">Odabir vaše Fantasy momčadi nikada nije lagan, ali ove sezone Fantasy Show je tu da vam pomogne u tim važnim odlukama.</desc>
+  </programme>
+  <programme start="20261226120000 +0100" stop="20261226123000 +0100" channel="Premier League.ba">
+    <title lang="bs">Preview, Thu 24 Dec</title>
+    <desc lang="bs">Za sveobuhvatan pregled nadolazećih vikend akcija, Premier League Preview pokriva sve aspekte. Dobijte detaljan uvid i članke o pričama koje stoje iza naslova.</desc>
+  </programme>
+  <programme start="20261226123000 +0100" stop="20261226233000 +0100" channel="Premier League.ba">
+    <title lang="bs">Premier League Live</title>
+    <desc lang="bs">Aston Villa v Leeds United / Tottenham Hotspur v Bournemouth (Goal Rush) / Hull City v Liverpool / Newcastle United v Manchester CityPremijer liga je najviši rang profesionalnog muškog nogometa u Engleskoj i jedna od vodećih i najpraćenijih liga na svijetu. Osnovana je 1992. godine, nakon što su se klubovi Prve divizije odvojili od Football League, a njome upravlja 20 klubova članova. Ekipe igraju međusobno kod kuće i u gostima tokom sezone od 38 utakmica, boreći se za titulu prvaka Engleske i mjesta u evropskim klupskim takmičenjima. Tri posljednjeplasirane ekipe ispadaju u EFL Championship, a zamjenjuju ih tri kluba koja izbore promociju.</desc>
   </programme>
   <channel id="Arena Fight.ba">
     <display-name lang="bs">Arena Fight</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/arena_fight.png"/>
   </channel>
-  <programme start="20261225020000 +0100" stop="20261225033000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">UFC 4, MMA</title>
+  <programme start="20261226020000 +0100" stop="20261226040000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">UFC 6, MMA</title>
     <desc lang="bs">Najpopularnija i najveća svjetska borilačka organizacija koja organizira borbe mješovitih borilačkih vještina diljem svijeta.</desc>
   </programme>
-  <programme start="20261225033000 +0100" stop="20261225040000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Mehraz vs Landouzy, MMA</title>
-    <desc lang="bs">Mješovite borilačke vještine je borilački sport u kojem se za pobjedu nad protivnikom koristi kombinacija velike većine borilačkih disciplina.</desc>
-  </programme>
-  <programme start="20261225040000 +0100" stop="20261225050000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Edwin de los Santos vs Joseph Adorno, boks</title>
+  <programme start="20261226040000 +0100" stop="20261226044500 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Bektemir Melikuziev vs Gabriel Rosado 2, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225050000 +0100" stop="20261225060000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Marquis Taylor vs Yoelvis Gomez, boks</title>
+  <programme start="20261226044500 +0100" stop="20261226051500 +0100" channel="Arena Fight.ba">
+    <title lang="bs">David Morrell vs Yamaguchi Falcão, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225060000 +0100" stop="20261225070000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Jaron Ennis vs Roiman Villa, boks</title>
+  <programme start="20261226051500 +0100" stop="20261226061500 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Gervonta Davis VS Ryan Garcia, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225070000 +0100" stop="20261225080000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">O'Shaquie Foster vs Rey Vargas, boks</title>
+  <programme start="20261226061500 +0100" stop="20261226070000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Lenier Pero vs Viktor Faust, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225080000 +0100" stop="20261225090000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Vasyl Lomachenko vs Jamaine Ortiz, boks</title>
+  <programme start="20261226070000 +0100" stop="20261226073000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Mario Barrios vs Jovanie Santiago, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225090000 +0100" stop="20261225091500 +0100" channel="Arena Fight.ba">
-    <title lang="bs">SPECIJAL, MMA za pocetnike</title>
-    <desc lang="bs">Arena Fight Specijal.</desc>
-  </programme>
-  <programme start="20261225091500 +0100" stop="20261225100000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Robeisy Ramirez vs Jose Matias Romero, boks</title>
+  <programme start="20261226073000 +0100" stop="20261226080000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Richard Riakporhe vs Krzysztof Glowacki, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225100000 +0100" stop="20261225110000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Bokscast 04, Almir Memić, emisija</title>
+  <programme start="20261226080000 +0100" stop="20261226083000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Tommy Fury vs Daniel Bocianski, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225110000 +0100" stop="20261225120000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Jack Cullen vs John Docherty, boks</title>
+  <programme start="20261226083000 +0100" stop="20261226090000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">David Adeleye vs Chris Healey, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225120000 +0100" stop="20261225123000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">SPECIJAL, Praktično streljaštvo, Skupština IPSC</title>
-    <desc lang="bs">Arena Fight Specijal.</desc>
-  </programme>
-  <programme start="20261225123000 +0100" stop="20261225131500 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Steve Rolls vs Christopher Brooker, boks</title>
+  <programme start="20261226090000 +0100" stop="20261226093000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Nick Ball vs Isaac Lowe, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225131500 +0100" stop="20261225140000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Marie Eve Dicaire vs Cinthia Lozano, boks</title>
+  <programme start="20261226093000 +0100" stop="20261226103000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Ekow Essuman vs Darren Tetley, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225140000 +0100" stop="20261225143000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">SPECIJAL, Dragan Ćaćić, Praktično streljaštvo</title>
-    <desc lang="bs">Arena Fight Specijal.</desc>
-  </programme>
-  <programme start="20261225143000 +0100" stop="20261225144500 +0100" channel="Arena Fight.ba">
-    <title lang="bs">SPECIJAL, Dragan Ćaćić, Praktično streljaštvo, Trening</title>
-    <desc lang="bs">Arena Fight Specijal.</desc>
-  </programme>
-  <programme start="20261225144500 +0100" stop="20261225150000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Mourad Aliev vs Mirko Tintor, boks</title>
+  <programme start="20261226103000 +0100" stop="20261226113000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">TYSON FURY VS DILLIAN WHYTE, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225150000 +0100" stop="20261225154500 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Yusuf Kanguel vs Avni Yildirim, boks</title>
+  <programme start="20261226113000 +0100" stop="20261226121500 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Chad Johnson vs Brian Maxwell, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225154500 +0100" stop="20261225163000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Dusan Veletic vs Kamil Sokolowski, boks</title>
+  <programme start="20261226121500 +0100" stop="20261226131500 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Jarrett Hurd vs Luis Arias, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225163000 +0100" stop="20261225173000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Lukas Fajk vs Sanel Hasanović, boks</title>
+  <programme start="20261226131500 +0100" stop="20261226134500 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Badou Jack vs Dervin Colina, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225173000 +0100" stop="20261225180000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Efe Ajagba vs Brian Howard, boks</title>
+  <programme start="20261226134500 +0100" stop="20261226144500 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Floyd Mayweather Jr vs Logan Paul, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225180000 +0100" stop="20261225190000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Joe Smith Jr vs Maxim Vlasov, boks</title>
+  <programme start="20261226144500 +0100" stop="20261226151500 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Robeisy Ramirez vs Satoshi Shimizu, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225190000 +0100" stop="20261225193000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Gvozdje i Slava, emisija</title>
-    <desc lang="bs">Ovo nije samo priča o mišićima. Ovo je priča o ljudima koji su pomerali granice ljudskog tela, rušili predrasude, menjali sport i stvarali kulturu koja je iz teretana stigla do filmskog platna, društvenih mreža i svetske industrije vredne milijarde dolara. Kroz deset tematskih epizoda, serijal istražuje rađanje bodibildinga, zlatnu eru Arnolda Švarcenegera, razvoj sporta u Jugoslaviji i Srbiji, živote šampiona, tajne priprema za takmičenja, odnos prema steroidima, uspon ženskog bodibildinga i budućnost koju oblikuju genetika, veštačka inteligencija i nove tehnologije. Pred kamerama su govorili najznačajniji srpski i regionalni šampioni, sportski funkcioneri, treneri, lekari i pioniri ovog sporta – ljudi koji su svojim rezultatima, znanjem i iskustvom ostavili neizbrisiv trag u istoriji bodibildinga:</desc>
-  </programme>
-  <programme start="20261225193000 +0100" stop="20261225200000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Floyd Mayweather Jr. vs Mikuru Asakura, boks</title>
+  <programme start="20261226151500 +0100" stop="20261226161500 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Naoya Inoue vs Stephen Fulton, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225200000 +0100" stop="20261225203000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Gerald Washington vs Charles Martin, boks</title>
+  <programme start="20261226161500 +0100" stop="20261226163000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Campbell Hatton VS Louis Fielding, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225203000 +0100" stop="20261225213000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Deontay Wilder and Tyson Fury 2, boks</title>
+  <programme start="20261226163000 +0100" stop="20261226170000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Galal Yafai vs Moises Calleros, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225213000 +0100" stop="20261225220000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Brian Mendoza vs Jeison Rosario, boks</title>
+  <programme start="20261226170000 +0100" stop="20261226173000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Fabio Wardley vs Michael Polite-Coffie, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
   </programme>
-  <programme start="20261225220000 +0100" stop="20261225223000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Direkt</title>
-    <desc lang="bs">Emisija DIREKT svojim će gledateljima predstaviti svijet borilačkih sportova, bivše, sadašnje i buduće prvake. Zvijezde, legende, majstori - svi će se naći u DIREKT-u.</desc>
-  </programme>
-  <programme start="20261225223000 +0100" stop="20261225230000 +0100" channel="Arena Fight.ba">
-    <title lang="bs">Daniyar Yeleussinov vs Julius Indongo, boks</title>
+  <programme start="20261226173000 +0100" stop="20261226184500 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Anthony Joshua vs Jermaine Franklin, boks</title>
     <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
+  </programme>
+  <programme start="20261226184500 +0100" stop="20261226193000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Ben Whittaker vs Vladimir Belujsky, boks</title>
+    <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
+  </programme>
+  <programme start="20261226193000 +0100" stop="20261226200000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Sam Eggington vs Joe Pigford, boks</title>
+    <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
+  </programme>
+  <programme start="20261226200000 +0100" stop="20261226211500 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Chris Billam-Smith vs Lawrence Okolie, boks</title>
+    <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
+  </programme>
+  <programme start="20261226211500 +0100" stop="20261226220000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">Jesus Ramos vs Joey Spencer, boks</title>
+    <desc lang="bs">Uživajte u najboljim mečevima koje vam donosi ova plemenita borilačka vještina.</desc>
+  </programme>
+  <programme start="20261226220000 +0100" stop="20261226230000 +0100" channel="Arena Fight.ba">
+    <title lang="bs">UFC Main Event 328, emisija</title>
+    <desc lang="bs">Najpopularnija i najveća svjetska borilačka organizacija koja organizira borbe mješovitih borilačkih vještina diljem svijeta.</desc>
   </programme>
   <channel id="Arena eSport.ba">
     <display-name lang="bs">Arena eSport</display-name>
     <icon src="https://mob.webtvstream.bhtelecom.ba/client/hq_logo/arena_esport.png"/>
   </channel>
-  <programme start="20261225000000 +0100" stop="20261225013000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">Arena PUBG sa Mausom</title>
-    <desc lang="bs">PUBG: Battlegrounds je online “battle royale“ igra razvijena i objavljena od strane Bluehole studija. Igra je objavljena 23. ožujka 2017 na Steamu. Lokalizirana i objavljena od strane Tencenta koji je također objavio i mobilnu verziju igre 20. ožujka 2018. Do ožujka 2018. godine verzija za Windows prodala je preko trideset milijuna kopija i zadržala vrhunac istovremenog broja igrača od preko tri milijuna što je najviše ikada na Steamu, dok je verzija za Xbox prodala više od pet milijuna primjeraka.</desc>
+  <programme start="20261226000000 +0100" stop="20261226004500 +0100" channel="Arena eSport.ba">
+    <title lang="bs">Arkadne Legende - Cold Heart &amp; Snake</title>
+    <desc lang="bs">Dobro je prisjetiti se klasika (ili barem ih upoznati), a ako tome dodamo zabavne trenutke koje će ovaj serijal pružati - onda nema greške!</desc>
   </programme>
-  <programme start="20261225013000 +0100" stop="20261225043000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">IEM BEIJING 2026 - 1/2 finale - MOUZ vs BetBoom</title>
-    <desc lang="bs">Intel Extreme Masters serija je međunarodnih esport turnira koji se održavaju u raznim zemljama diljem svijeta.</desc>
-  </programme>
-  <programme start="20261225043000 +0100" stop="20261225060000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">Profesor Babic i Fortnite Chapter 7</title>
-    <desc lang="bs">Fortnite Chapter 7: Pacific Break. Novitet iz EpicGames studija i do sada neviđene Fortnite avanture sa Babićem.</desc>
-  </programme>
-  <programme start="20261225060000 +0100" stop="20261225063000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">KidArena - MIGZI - Sackboy</title>
-    <desc lang="bs">Voditelji/streameri igraju igre, objašnjavaju mehanike, daju trikove i rade kratke “recenzije”/playthrough epizode.</desc>
-  </programme>
-  <programme start="20261225063000 +0100" stop="20261225070000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">CaoTutiFruti je ASTROBOT 2</title>
-    <desc lang="bs">Vaš omiljeni kamiondžija postaće AstroBot - junak istoimene igre.</desc>
-  </programme>
-  <programme start="20261225070000 +0100" stop="20261225074500 +0100" channel="Arena eSport.ba">
+  <programme start="20261226004500 +0100" stop="20261226013000 +0100" channel="Arena eSport.ba">
     <title lang="bs">KidArena - SAREZZA ROBLOX</title>
     <desc lang="bs">Voditelji/streameri igraju igre, objašnjavaju mehanike, daju trikove i rade kratke “recenzije”/playthrough epizode.</desc>
   </programme>
-  <programme start="20261225074500 +0100" stop="20261225083000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">KidArena - TASTELESS ROCKET LEAGUE</title>
-    <desc lang="bs">Voditelji/streameri igraju igre, objašnjavaju mehanike, daju trikove i rade kratke “recenzije”/playthrough epizode.</desc>
+  <programme start="20261226013000 +0100" stop="20261226043000 +0100" channel="Arena eSport.ba">
+    <title lang="bs">IEM BEIJING 2026 - FINALE - MongolZ vs MOUZ</title>
+    <desc lang="bs">Intel Extreme Masters serija je međunarodnih esport turnira koji se održavaju u raznim zemljama diljem svijeta.</desc>
   </programme>
-  <programme start="20261225083000 +0100" stop="20261225100000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">Legendarni TKDSPALE - Apex Legends</title>
-    <desc lang="bs">Apex Legends je besplatna battle royale videoigra koju je razvio Respawn Entertainment i objavio EA.</desc>
+  <programme start="20261226043000 +0100" stop="20261226060000 +0100" channel="Arena eSport.ba">
+    <title lang="bs">Profesor Babic i Fortnite Chapter 7</title>
+    <desc lang="bs">Fortnite Chapter 7: Pacific Break. Novitet iz EpicGames studija i do sada neviđene Fortnite avanture sa Babićem.</desc>
   </programme>
-  <programme start="20261225100000 +0100" stop="20261225103000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">KidArena - BABIC LEGO FORTNITE</title>
-    <desc lang="bs">Voditelji/streameri igraju igre, objašnjavaju mehanike, daju trikove i rade kratke “recenzije”/playthrough epizode.</desc>
+  <programme start="20261226060000 +0100" stop="20261226070000 +0100" channel="Arena eSport.ba">
+    <title lang="bs">Cold Heart - Tekken 8</title>
+    <desc lang="bs">Tekken 7 je borbena igra koju je razvio i objavio Bandai Namco Entertainment.</desc>
   </programme>
-  <programme start="20261225103000 +0100" stop="20261225120000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">TURBOMIGZI - NFS ProStreet</title>
-    <desc lang="bs">Migzi prelazi s ulica na zvanične staze! Need for Speed ProStreet razlikuje se od prethodnih naslova iz serijala Need for Speed po tome što fokus s ilegalnih, opasnih uličnih trka prebacuje na kontrolisane, zvanične utrke organizovane na zatvorenim stazama! Uz svojevrsnu kombinaciju stare mehanike arkadne vožnje, ručnog upravljanja i simulacije utrka, u prvi plan dolaze tehnička podešavanja i tuning automobila, kao i realistična oštećenja koja unose dodatni sloj taktike i strategije!</desc>
-  </programme>
-  <programme start="20261225120000 +0100" stop="20261225123000 +0100" channel="Arena eSport.ba">
+  <programme start="20261226070000 +0100" stop="20261226073000 +0100" channel="Arena eSport.ba">
     <title lang="bs">KidArena - TKDSPALE - DIRT RALLY</title>
     <desc lang="bs">Voditelji/streameri igraju igre, objašnjavaju mehanike, daju trikove i rade kratke “recenzije”/playthrough epizode.</desc>
   </programme>
-  <programme start="20261225123000 +0100" stop="20261225140000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">TASTELESS LoL-uje</title>
-    <desc lang="bs">Igor Tasteless Radusinović vas sprovodi kroz 101 League of Legends - a i dublje od toga!</desc>
+  <programme start="20261226073000 +0100" stop="20261226081500 +0100" channel="Arena eSport.ba">
+    <title lang="bs">KidArena - TASTELESS ROCKET LEAGUE</title>
+    <desc lang="bs">Voditelji/streameri igraju igre, objašnjavaju mehanike, daju trikove i rade kratke “recenzije”/playthrough epizode.</desc>
   </programme>
-  <programme start="20261225140000 +0100" stop="20261225150000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">Vlada i Snake - Dune</title>
-    <desc lang="bs">Dune: Awakening je survival igra koju je razvio i objavio Funcom. Riječ je o multiplayer igri koja je izdana za Windows 10. lipnja 2025., s ranim pristupom koji je započeo 5. lipnja. Na početku igre igrač može stvoriti vlastiti igrivi avatar, prilagoditi njegov izgled i odabrati njegovo porijeklo. Igrači moraju upravljati razinom žeđi svog lika i održavati svoju obuću. Također moraju skupljati resurse koji se mogu koristiti za izradu novih predmeta i izgradnju skloništa, iako će morati plaćati porez Caru ako odluče izgraditi ispostavu. Kako igrači napreduju, otključavat će nove vještine, oružja i naprave koje se koriste za borbu i kretanje.</desc>
+  <programme start="20261226081500 +0100" stop="20261226094500 +0100" channel="Arena eSport.ba">
+    <title lang="bs">Profesor Babic gazi Valorant</title>
+    <desc lang="bs">Valorant je "pucačina iz prvog lica" smeštena u blisku budućnost. Najbolji igrači i zagriženi gejmeri takmiče se na turniru čiji je nagradni fond 675.000 američkih dolara.</desc>
   </programme>
-  <programme start="20261225150000 +0100" stop="20261225180000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">PGL CS2 MAJOR SINGAPORE 2026 - STAGE 1 - Lynn Vision vs Heroic</title>
+  <programme start="20261226094500 +0100" stop="20261226101500 +0100" channel="Arena eSport.ba">
+    <title lang="bs">KidArena - MIGZI - Sackboy</title>
+    <desc lang="bs">Voditelji/streameri igraju igre, objašnjavaju mehanike, daju trikove i rade kratke “recenzije”/playthrough epizode.</desc>
+  </programme>
+  <programme start="20261226101500 +0100" stop="20261226114500 +0100" channel="Arena eSport.ba">
+    <title lang="bs">SAREZZA MINECRAFT</title>
+    <desc lang="bs">Minecraft je najprodavanija sandbox video igra u istoriji, u kojoj igrači istražuju proceduralno generisane svetove i grade strukture od 3D blokova. Sa više od 300 miliona prodatih primeraka, igra nudi potpunu slobodu izbora: od preživljavanja skupljanjem resursa do neograničene gradnje u kreativnom modu.</desc>
+  </programme>
+  <programme start="20261226114500 +0100" stop="20261226121500 +0100" channel="Arena eSport.ba">
+    <title lang="bs">CaoTutiFruti je ASTROBOT 2</title>
+    <desc lang="bs">Vaš omiljeni kamiondžija postaće AstroBot - junak istoimene igre.</desc>
+  </programme>
+  <programme start="20261226121500 +0100" stop="20261226134500 +0100" channel="Arena eSport.ba">
+    <title lang="bs">Legendarni TKDSPALE - Apex Legends</title>
+    <desc lang="bs">Apex Legends je besplatna battle royale videoigra koju je razvio Respawn Entertainment i objavio EA.</desc>
+  </programme>
+  <programme start="20261226134500 +0100" stop="20261226143000 +0100" channel="Arena eSport.ba">
+    <title lang="bs">KidArena - SAREZZA ROBLOX</title>
+    <desc lang="bs">Voditelji/streameri igraju igre, objašnjavaju mehanike, daju trikove i rade kratke “recenzije”/playthrough epizode.</desc>
+  </programme>
+  <programme start="20261226143000 +0100" stop="20261226150000 +0100" channel="Arena eSport.ba">
+    <title lang="bs">KidArena - BABIC LEGO FORTNITE</title>
+    <desc lang="bs">Voditelji/streameri igraju igre, objašnjavaju mehanike, daju trikove i rade kratke “recenzije”/playthrough epizode.</desc>
+  </programme>
+  <programme start="20261226150000 +0100" stop="20261226180000 +0100" channel="Arena eSport.ba">
+    <title lang="bs">PGL CS2 MAJOR SINGAPORE 2026 - STAGE 1 - M80 vs 100Thieves</title>
     <desc lang="bs">Counter-Strike 2 je taktička pucačina iz prvog lica za više igrača iz 2023. godine koju je razvio i objavio Valve. To je peti glavni nastavak serijala Counter-Strike.</desc>
   </programme>
-  <programme start="20261225180000 +0100" stop="20261225193000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">MIGZ1 - GTA 6</title>
-    <desc lang="bs">Neki planovi se kuju godinama. Ovo je jedan od njih. Najiščekivanija i najbolje ocijenjena videoigra svih vremena je i na Arena Esport kanalima!</desc>
-  </programme>
-  <programme start="20261225193000 +0100" stop="20261225223000 +0100" channel="Arena eSport.ba">
-    <title lang="bs">PGL CS2 MAJOR SINGAPORE 2026 - STAGE 1 - Imperial vs WildCard</title>
-    <desc lang="bs">Counter-Strike 2 je taktička pucačina iz prvog lica za više igrača iz 2023. godine koju je razvio i objavio Valve. To je peti glavni nastavak serijala Counter-Strike.</desc>
-  </programme>
-  <programme start="20261225223000 +0100" stop="20261226000000 +0100" channel="Arena eSport.ba">
+  <programme start="20261226180000 +0100" stop="20261226193000 +0100" channel="Arena eSport.ba">
     <title lang="bs">TASTELESS-OV PRSTEN - Shadow of War</title>
     <desc lang="bs">Tasteless nastavlja svoj put kroz Mordor u igri Shadow of War. Talion i Celebrimbor se vraćaju, ali ovaj put nije dovoljno samo preživjeti Sauronovu vojsku. Nakon događaja iz igre Shadow of Mordor, njihov rat prerasta u otvorenu borbu za kontrolu nad cijelim Mordorom, uz nove moći, veće tvrđave i daleko opasnije protivnike. Sistem Nemesis vraća se još ambiciozniji. Orci pamte prethodne susrete, napreduju u hijerarhiji, sklapaju saveze i planiraju osvetu, a svaki napad na tvrđavu može stvoriti sasvim drugačiju priču. Tasteless sada ne sije samo haos među Sauronovim redovima nego gradi i vlastitu vojsku kojom pokušava preuzeti teritoriju iznutra. Ako je Shadow of Mordor bio priča o osveti, Shadow of War je priča o osvajanju. Više orkova, veće bitke, opasnije tvrđave i mnogo više prilika da vam jedan pogrešan potez stvori neprijatelja koji će vas proganjati satima!</desc>
+  </programme>
+  <programme start="20261226193000 +0100" stop="20261226203000 +0100" channel="Arena eSport.ba">
+    <title lang="bs">PGL CS2 MAJOR SINGAPORE 2026 - STAGE 2 - G2 vs Liquid</title>
+    <desc lang="bs">Counter-Strike 2 je taktička pucačina iz prvog lica za više igrača iz 2023. godine koju je razvio i objavio Valve. To je peti glavni nastavak serijala Counter-Strike.</desc>
+  </programme>
+  <programme start="20261226203000 +0100" stop="20261226213000 +0100" channel="Arena eSport.ba">
+    <title lang="bs">PGL CS2 MAJOR SINGAPORE 2026 - STAGE 2 - NaVi vs PARIVISION</title>
+    <desc lang="bs">Counter-Strike 2 je taktička pucačina iz prvog lica za više igrača iz 2023. godine koju je razvio i objavio Valve. To je peti glavni nastavak serijala Counter-Strike.</desc>
+  </programme>
+  <programme start="20261226213000 +0100" stop="20261226223000 +0100" channel="Arena eSport.ba">
+    <title lang="bs">PGL CS2 MAJOR SINGAPORE 2026 - STAGE 2 - G2 vs NiP</title>
+    <desc lang="bs">Counter-Strike 2 je taktička pucačina iz prvog lica za više igrača iz 2023. godine koju je razvio i objavio Valve. To je peti glavni nastavak serijala Counter-Strike.</desc>
+  </programme>
+  <programme start="20261226223000 +0100" stop="20261227000000 +0100" channel="Arena eSport.ba">
+    <title lang="bs">MIGZ1 - Clair Obscur: Expedition 33</title>
   </programme>
   <channel id="AD Sports Premium 1">
     <display-name lang="xx">AD Sports Premium 1</display-name>
